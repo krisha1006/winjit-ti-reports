@@ -1,136 +1,138 @@
-# Winjit Daily TI Digest — 2026-12-04
+# Winjit Daily TI Digest — 2026-12-05
 
-_Auto-generated. Window: last ~24h. Fetched at 2026-12-04T04:01:36.375654+00:00Z_
+_Auto-generated. Window: last ~24h. Fetched at 2026-12-05T11:39:45.339580+00:00Z_
 
-**At a glance:** 1 new KEV · 64 new HIGH/CRITICAL CVEs · 25 new GitHub advisories · 20 new ransomware victims posted
+**At a glance:** 3 new KEV · 64 new HIGH/CRITICAL CVEs · 25 new GitHub advisories · 20 new ransomware victims posted
 _Note: CISA KEV, NVD, GitHub Advisories and ransomware.live are genuinely "new since yesterday." The IOC blocklists below (Spamhaus DROP, blocklist.de, CINS Army, IPsum, SSL Blacklist, Feodo Tracker) are current full-list snapshots from each provider, not day-over-day diffs -- expect a lot of overlap with yesterday's report there, that's expected, not a bug._
 
 ## CISA KEV — newly added actively-exploited CVEs
 | CVE | Vendor | Product | Name | Ransomware use | Required action |
 |---|---|---|---|---|---|
-| CVE-2026-87887 | Acronis | Acronis Backup | Acronis Acronis Backup Incorrect Authorization Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-139934 | Microsoft | Azure API Management (APIM) | Microsoft Azure API Management Incorrect Authorization Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-80325 | Ping Identity | PingIDM | Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-80326 | Ping Identity | PingIDM | Ping Identity PingIDM Improper Preservation of Permissions Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
 
 ## NVD — new HIGH/CRITICAL CVEs published
 _Sorted by CVSS (highest first). EPSS = probability of real-world exploitation in the next 30 days (FIRST.org)._
 | CVE | CVSS | EPSS | Description |
 |---|---|---|---|
-| CVE-2026-13136 | 10.0 | 1.6% | An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service a |
-| CVE-2026-133300 | 10.0 | n/a | Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-142475 | 9.9 | 0.4% | A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_in |
-| CVE-2026-18919 | 9.9 | 0.8% | An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticate |
-| CVE-2026-19214 | 9.9 | 0.9% | An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticate |
-| CVE-2026-19215 | 9.9 | 0.9% | An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticate |
-| CVE-2026-19216 | 9.9 | 0.9% | An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticate |
-| CVE-2026-119106 | 9.8 | 1.0% | IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow. |
-| CVE-2026-141455 | 9.8 | 1.7% | The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up t |
-| CVE-2026-60051 | 9.8 | 0.6% | An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and  |
-| CVE-2026-143966 | 9.8 | n/a | Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route. Attackers can s |
-| CVE-2026-108183 | 9.8 | n/a | IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced Job Scheduler for i. By sending specially crafted network requests to the service, |
-| CVE-2025-15660 | 9.6 | 0.8% | A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary f |
-| CVE-2026-13660 | 9.6 | 0.6% | A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in  |
-| CVE-2026-18155 | 9.6 | n/a | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code du |
-| CVE-2026-18160 | 9.6 | n/a | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to |
-| CVE-2026-142709 | 9.1 | 3.3% | A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of th |
-| CVE-2026-143883 | 9.1 | n/a | A flaw has been found in Edimax BR-6208AC 1.03. The impacted element is the function formAccept of the file /goform/formAccept of the component Web-based Configuration Interface. This manipulation of  |
-| CVE-2026-143935 | 9.1 | n/a | A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/formWlbasic of the component Web-based Configuration Interface. Such manipulation of  |
-| CVE-2026-120601 | 8.8 | 0.6% | IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input. |
-| CVE-2026-16549 | 8.8 | 0.7% | A missing authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and c |
-| CVE-2026-143825 | 8.8 | n/a | A vulnerability was identified in NetEase AcFilter64 2.0.1.7. The impacted element is an unknown function in the library AcFilter64.sys of the component WFP Callout Communication Handler. Such manipul |
-| CVE-2026-19689 | 8.7 | 0.9% | An improper limitation of a pathname to a restricted directory vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users |
-| CVE-2026-144579 | 8.6 | n/a | curl_cffi 0.15.0 through 0.17.0 contains a server-side request forgery protection bypass in allow_redirects='safe' mode because is_internal_ip() omits 0.0.0.0 and IPv4-mapped IPv6 addresses. Malicious |
-| CVE-2026-128877 | 8.5 | 0.4% | IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this client is intended to contact only the server itself. The destinat |
-| CVE-2026-143862 | 8.3 | n/a | A vulnerability was found in ProFTPD up to 1.3.10rc5. Affected by this issue is the function auth_user of the file modules/mod_auth.c. The manipulation results in improper authentication. The attack m |
-| CVE-2026-144607 | 8.3 | n/a | Tencent WeKnora 0.3.2 through 0.9.1 contains an incorrect authorization vulnerability that allows any self-registered tenant admin to replace the global DocumentReader address via the docreader reconn |
-| CVE-2026-19690 | 8.2 | 0.6% | An incorrect authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote attackers to read arbitrary files and write limited fil |
-| CVE-2026-144586 | 8.2 | n/a | LangBot through 4.11.9 contains a symlink following vulnerability in MCP stdio workspace staging that allows sandboxed code to delete or overwrite host files outside the Box sandbox. Code running in t |
-| CVE-2026-120068 | 8.1 | 0.5% | IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality. |
-| CVE-2026-102498 | 8.1 | n/a | A flaw was found in FreeIPA. The VLV feature entry's ACI grants the proxy right to unauthenticated clients. An unauthenticated LDAP client can exploit this, combined with how the directory server eval |
-| CVE-2026-144588 | 8.1 | n/a | turbo-graph 2.8.9 before 3.0.0 contains a cross-site request forgery vulnerability that allows malicious web pages to run Turborepo tasks because the /api/run and /api/graph handlers lack Origin, Refe |
-| CVE-2026-144598 | 8.1 | n/a | Homebox 0.22.0-rc.2 through 0.27.1 contains an authentication bypass vulnerability in UserService.LoginOIDC that allows attackers to take over existing accounts by matching unverified OIDC email addre |
-| CVE-2026-144674 | 8.1 | n/a | UVdesk core-framework through 1.1.7 contains a missing authorization vulnerability in EmailSettingsXHR::updateSettingsXHR that allows any authenticated agent to overwrite config/packages/uvdesk.yaml b |
-| CVE-2026-144446 | 7.8 | n/a | bitproto before 1.3.3 contains a code injection vulnerability that allows attackers to inject code into generated sources by embedding double quotes in .bitproto string constants. Attackers can supply |
-| CVE-2026-144447 | 7.8 | n/a | MassCube before 1.2.23 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying crafted pickle-based MS/MS library files to load_ms2_db. Attackers can dist |
-| CVE-2026-144448 | 7.8 | n/a | Cell-ACDC through 1.9.0 contains a code injection vulnerability that allows attackers to execute code by supplying malicious combined-measurement equations evaluated with pandas DataFrame.eval. Attack |
-| CVE-2026-144449 | 7.8 | n/a | NNPDF EKO through 0.15.8 contains a path traversal vulnerability in EKO.read that allows attackers to write files outside the extraction directory via symbolic link tar members. Attackers can supply a |
-| CVE-2026-144450 | 7.8 | n/a | galpy through 1.12.2 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying a crafted pickle file loaded via the savefilename argument. Attackers can pro |
-| CVE-2026-144451 | 7.8 | n/a | VIP (vip-hci) through 2.1.2 contains an unsafe deserialization vulnerability in Saveable.load that allows attackers to execute code by supplying crafted .npz files loaded with allow_pickle enabled. At |
-| CVE-2026-144576 | 7.8 | n/a | PDM through 2.29.8 contains a code execution vulnerability that allows malicious repositories to run scripts by shipping a .pdm-python file pointing to an executable. When a user runs commands like pd |
-| CVE-2026-144677 | 7.7 | n/a | Flagsmith 2.215.0 through 2.297.1 contains a credential exposure vulnerability that allows organisation members to leak the server-wide GitHub personal access token by submitting code references with  |
-| CVE-2026-144603 | 7.6 | n/a | PostGIS before 3.7.0 contains an integer overflow vulnerability in rt_raster_generate_new_band that allows authenticated database roles to access out-of-bounds memory by creating oversized raster band |
-| CVE-2026-142692 | 7.5 | 0.7% | pound 4.17 before 4.24 contains an integer underflow vulnerability in the list-valued header parser in src/http.c that allows unauthenticated remote attackers to crash the proxy via a quoted header el |
-| CVE-2026-115549 | 7.5 | 0.7% | IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote attacker to obtain sensitive information due to improper input validation. |
-| CVE-2026-119355 | 7.5 | 0.4% | IBM Concert 1.0 through 3.0.1.1 could allow a remote attacker to obtain sensitive information due to the use of weak cryptographic algorithms. |
-| CVE-2026-120078 | 7.5 | 0.7% | IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an authorization bypass resulting from improper enforcement of administrator-only cod |
-| CVE-2026-143959 | 7.5 | n/a | SigNoz signoz-mcp-server before 0.18.0 contains a credential disclosure vulnerability that allows unauthenticated attackers to obtain the server-held SigNoz API key by supplying an attacker-controlled |
-| CVE-2026-143968 | 7.5 | n/a | Retainful - WooCommerce Abandoned Cart Recovery plugin before 2.6.46 contains an authentication bypass vulnerability in the /retainful-api/v1/coupon REST route that allows unauthenticated attackers to |
-| CVE-2026-143977 | 7.5 | n/a | expo-jwt before 1.8.3 contains an authentication bypass vulnerability that allows remote attackers to skip signature verification by setting alg none in the JWT header. Attackers can forge unsigned to |
-| CVE-2026-144253 | 7.5 | n/a | RabbitMQ 3.13.x before 3.13.19, 4.0.x before 4.0.24, 4.1.x before 4.1.15, 4.2.x before 4.2.10, and 4.3.x before 4.3.5 allows a policymaker-tagged management user to execute arbitrary BEAM functions be |
-| CVE-2026-144438 | 7.5 | n/a | PAPPL 1.2.0 through 1.4.13 contains an integer overflow vulnerability in papplJobFilterImage() in pappl/job-filter.c when computing source rows for fill-scaled images. Unauthenticated remote attackers |
-| CVE-2026-144572 | 7.5 | n/a | @libp2p/kad-dht through 16.4.11 contains a record validation bypass in verifyRecord that allows unauthenticated remote peers to store unvalidated DHT records using constructor or toString key namespac |
-| CVE-2026-144574 | 7.5 | n/a | geopy through 2.5.0 contains a regular expression denial of service vulnerability in Point.from_string() that allows remote attackers to exhaust CPU by supplying crafted strings under the 256-characte |
-| CVE-2026-144590 | 7.5 | n/a | adm-zip through 0.6.1 contains a denial of service vulnerability that allows remote attackers to crash Node.js processes by supplying ZIP archives with malformed STORED or unknown-method entries. The  |
-| CVE-2026-144622 | 7.5 | n/a | tusd before 2.10.3 contains an improper access control vulnerability in the gcsstore backend that allows unauthenticated attackers to delete other uploads' data by ID prefix. Attackers can send DELETE |
-| CVE-2026-144679 | 7.4 | n/a | Thanos through 0.42.5 contains a path traversal vulnerability in Receive that allows unauthenticated remote-write clients to target the data directory by supplying '.' or '..' as the tenant ID. Attack |
-| CVE-2026-142524 | 7.3 | 0.4% | A weakness has been identified in Dipali-Patil-11 Orphanage_Management_System_Php. The affected element is an unknown function of the file donation-form.php. This manipulation of the argument program  |
-| CVE-2026-142695 | 7.3 | 0.5% | A vulnerability was found in Textpattern CMS up to 4.9.1. Affected is the function doTxpValidate of the file textpattern/include/txp_auth.php. Performing a manipulation results in authentication bypas |
-| CVE-2026-143860 | 7.3 | n/a | A flaw has been found in macrozheng mall-swarm up to 1.0.3. Affected is the function MinioController.upload of the file SaTokenConfig.java of the component MinIO Upload Handler. Executing a manipulati |
-| CVE-2026-121847 | 7.2 | n/a | A flaw was found in 389-ds-base. After a client authenticated as a replication bind DN establishes a replication session, the server marks the entire LDAP connection as a trusted replication session i |
-| CVE-2026-144611 | 7.2 | n/a | modified eCommerce Shopsoftware through 3.3.0 contains an SQL injection vulnerability that allows authenticated administrators to inject SQL through the unescaped ot_class parameter in admin/orders_ed |
-| CVE-2026-144673 | 7.2 | n/a | UVdesk core-framework through 1.1.7 contains a privilege escalation vulnerability that allows agents with the agent-management privilege to create Super Admin accounts via createAgent. Attackers can s |
-| CVE-2026-144237 | 7.1 | n/a | RabbitMQ Server 4.4.0 before 4.4.1, 4.3.0 before 4.3.8, 4.2.0 before 4.2.13, 4.1.0 before 4.1.18, and 3.13.0 before 3.13.22 contains an authorization bypass in the LDAP backend because ${username} and |
+| CVE-2026-144884 | 10.0 | n/a | A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead  |
+| CVE-2026-145040 | 9.8 | n/a | WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER  |
+| CVE-2026-145051 | 9.8 | n/a | WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the confi |
+| CVE-2026-145055 | 9.8 | n/a | PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code, praisonai-deploy, praisonai-mcp and praisonai-sandbox before |
+| CVE-2026-142640 | 9.8 | n/a | The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions |
+| CVE-2026-142685 | 9.8 | n/a | The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_short |
+| CVE-2026-144337 | 9.3 | n/a | osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::html |
+| CVE-2026-145062 | 8.8 | n/a | SiYuan 3.8.10 before 3.8.11 fails to escape custom block attribute names from imported .sy.zip files in openFileAttr's attribute panel. Attackers can craft an attribute name containing an img onerror  |
+| CVE-2026-145038 | 8.3 | n/a | SiYuan 3.8.8-alpha.4 before 3.8.11 contains a stored cross-site scripting vulnerability because the unused asset cleanup dialog for encrypted notebooks does not treat imported asset names as plain tex |
+| CVE-2026-144586 | 8.2 | 0.7% | LangBot through 4.11.9 contains a symlink following vulnerability in MCP stdio workspace staging that allows sandboxed code to delete or overwrite host files outside the Box sandbox. Code running in t |
+| CVE-2026-144944 | 8.1 | n/a | Dolibarr ERP CRM versions 22.0.0 through 24.0.3 contain a broken object-level authorization vulnerability in the EventAttendees REST API that allows authenticated users with generic project permission |
+| CVE-2026-144969 | 8.1 | n/a | ZITADEL 4.0.0 before 4.20.8 contains an account takeover vulnerability in Login V2 that allows unauthenticated attackers to hijack external IdP sign-ins by spoofing public host headers. Attackers send |
+| CVE-2026-145022 | 8.1 | n/a | ZITADEL from 4.0.0 before 4.20.5 contains an MFA bypass vulnerability in Login V2 that allows attackers knowing a user's password to enroll new authenticators without verifying the enrolled second fac |
+| CVE-2026-145259 | 8.1 | n/a | RayLabsHQ gitea-mirror before 3.57.0 contains a missing authorization vulnerability in /api/auth/sso/register that allows any authenticated user to register a domain-verified OIDC provider for another |
+| CVE-2026-92728 | 8.1 | n/a | A heap out-of-bounds write flaw was found in GRUB2's DNS response parser. In recv_hook() (grub-core/net/dns.c), the address array is allocated from the DNS answer count (ancount), but A/AAAA appends a |
+| CVE-2026-145359 | 8.1 | n/a | MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Att |
+| CVE-2026-144448 | 7.8 | 0.4% | Cell-ACDC through 1.9.0 contains a code injection vulnerability that allows attackers to execute code by supplying malicious combined-measurement equations evaluated with pandas DataFrame.eval. Attack |
+| CVE-2026-145173 | 7.8 | n/a | radare2 6.1.6 through 6.2.6 contains an OS command injection vulnerability that allows attackers to execute commands by supplying crafted r2pipe:// map URIs in RPRJ project files. The rprj_maps_restor |
+| CVE-2026-144677 | 7.7 | 0.6% | Flagsmith 2.215.0 through 2.297.1 contains a credential exposure vulnerability that allows organisation members to leak the server-wide GitHub personal access token by submitting code references with  |
+| CVE-2026-144622 | 7.5 | 0.9% | tusd before 2.10.3 contains an improper access control vulnerability in the gcsstore backend that allows unauthenticated attackers to delete other uploads' data by ID prefix. Attackers can send DELETE |
+| CVE-2026-144965 | 7.5 | n/a | Docutils before 0.23.1 contains a local file disclosure vulnerability in the HTML and ODT writers that embed image directive files despite file_insertion_enabled being disabled. Attackers supplying re |
+| CVE-2026-135109 | 7.5 | n/a | An **allocation of resources without limits or throttling** issue has been found in the dcesrv_samr_ChangePasswordUser4 function in samr_password.c of the SAMR password-change handling in the **Samba* |
+| CVE-2026-145028 | 7.5 | n/a | WWBN AVideo before 29.9.0 contains a missing authorization vulnerability in the public Roku feed (feed/index.php?roku=1) that allows unauthenticated attackers to bypass video password protection. Atta |
+| CVE-2026-145031 | 7.5 | n/a | Zebra zebrad before 7.1.0, zebra-consensus before 19.0.0, and zebra-network before 16.0.0 trust a downloaded block's coinbase height before validating it against the header-committed Merkle root or pa |
+| CVE-2026-145042 | 7.5 | n/a | Zebra zebrad before 7.1.0 and zebra-state before 17.0.0 contain a memory exhaustion vulnerability because each non-finalized chain fork and each block finalization makes a full copy of the created_utx |
+| CVE-2026-145060 | 7.5 | n/a | pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to cause large memory usage through crafted PDF files. Attackers can supply a PDF with many cross-reference stream |
+| CVE-2026-145069 | 7.5 | n/a | Zebra zebrad before 7.1.0 and zebra-state before 17.0.0 treat any queued child of the last checkpoint-verified block as the end of checkpoint sync in StateService::queue_and_commit_to_non_finalized_st |
+| CVE-2026-145078 | 7.5 | n/a | SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability because the transactions WebSocket push fails to filter handler-named block attributes. Attackers can supply a .sy.zip import  |
+| CVE-2026-145082 | 7.5 | n/a | pypdf before 7.1.1 contains an uncontrolled resource consumption vulnerability that allows attackers to cause large memory usage by supplying crafted page label prefixes. Attackers can craft a PDF wit |
+| CVE-2026-145085 | 7.5 | n/a | pypdf before 7.1.1 does not enforce cross-reference stream entry limits when parsing PDFs with hybrid cross-reference tables, because overly broad exception handling suppresses the limit violations. A |
+| CVE-2026-145091 | 7.5 | n/a | pypdf before 7.1.1 contains a resource exhaustion vulnerability that allows attackers to trigger large memory usage through the inline image fallback parsing path. Attackers can craft a malicious PDF  |
+| CVE-2026-145164 | 7.5 | n/a | domutils 2.8.0 before 4.1.0 contains a memory exhaustion vulnerability in getFeed() that allows remote attackers to crash Node.js processes by supplying feeds with nested items. Attackers can nest man |
+| CVE-2026-145182 | 7.5 | n/a | Mullvad gotatun 0.1.0 before 0.10.1 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the Linux UDP receive task by sending an empty datagram. The recvmm |
+| CVE-2026-145191 | 7.5 | n/a | ChronoFrame before 1.2.0 contains a missing authorization vulnerability in the single-setting settings API route that allows unauthenticated attackers to read secret settings because GET requests lack |
+| CVE-2026-144813 | 7.5 | n/a | A flaw has been found in Shenzhen Xiaopai Technology LC2310-CSD53 1.00.18. This affects an unknown part of the component RTSP Service. Executing a manipulation can lead to denial of service. The attac |
+| CVE-2026-144815 | 7.5 | n/a | A flaw has been found in EZVIZ CS-C2C and CS-C6c 5.3. This impacts an unknown function of the component RTSP Service. Executing a manipulation can lead to resource consumption. The attack can be execu |
+| CVE-2026-144817 | 7.5 | n/a | A vulnerability was found in EZVIZ CS-C2C and CS-C6c 5.3. Affected by this vulnerability is an unknown functionality of the component RTSP Service. The manipulation results in resource consumption. Th |
+| CVE-2026-144497 | 7.5 | n/a | Chaptarr before 0.9.999 contains an authentication bypass vulnerability that allows remote attackers to access the UI by exploiting missing HTTP Host header validation when local-address authenticatio |
+| CVE-2026-118203 | 7.5 | n/a | The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 7.4.10 via the 'form |
+| CVE-2026-136895 | 7.5 | n/a | The Arigato Autoresponder and Newsletter plugin for WordPress is vulnerable to blind SQL Injection via the 'wpforms[fields][<name_field_id>][first] / [last]' parameter in all versions up to, and inclu |
+| CVE-2026-144956 | 7.4 | n/a | Hoverfly before 1.12.17 contains an improper certificate validation vulnerability in GetHttpClient in core/http.go that disables upstream TLS verification when -client-authentication-ca-cert is unset. |
+| CVE-2026-145360 | 7.4 | n/a | bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the 'browser' |
+| CVE-2026-144745 | 7.3 | n/a | A vulnerability was determined in OpenBMB Internet of Agents up to 9d78e88e47160eb42ee1ee8538c05e1c2c47877a. Affected by this vulnerability is the function launch_goal of the file im_client/main.py of |
+| CVE-2026-144776 | 7.3 | n/a | A security flaw has been discovered in toss es-toolkit up to 1.53.0. Affected by this vulnerability is the function template of the file src/compat/string/template.ts. Performing a manipulation result |
+| CVE-2026-145020 | 7.3 | n/a | SiYuan from 3.8.7 before 3.8.11 contains a TLS enforcement bypass vulnerability that allows remote attackers to receive the authentication page over plaintext HTTP by adding '://' to the request query |
+| CVE-2026-144886 | 7.3 | n/a | A security flaw has been discovered in Kinkando Dormitory-Management-System fec1a4d56880483124294772e42369cb319ae99b/4a1e43cc62ec46d92e1380ce2d3baed1a4a24955. This affects the function checkValid of t |
+| CVE-2026-144912 | 7.3 | n/a | A vulnerability was detected in SourceCodester Online Clothing Store 1.0. This vulnerability affects unknown code of the file check.php. Performing a manipulation of the argument hello results in sql  |
+| CVE-2026-144914 | 7.3 | n/a | A vulnerability has been found in Youzan ZanProxy 5.0.0/5.1.0. Impacted is the function getDataFilePath of the file src/core/services/mock.ts of the component Mock Data Service. The manipulation of th |
+| CVE-2026-144916 | 7.3 | n/a | A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. The impacted element is an unknown function of the file packages/dbgpt-serve/src/dbgpt_serve/connector/api/endpoints.py of the compon |
+| CVE-2026-144962 | 7.2 | n/a | Nginx UI from 2.4.1 before 2.9.2 contains a directive denylist bypass in internal/config/validation.go that allows authenticated users with configuration write access to smuggle blocked directives by  |
+| CVE-2026-145033 | 7.2 | n/a | Grav from 1.7.0 before 1.7.53.11 contains a privilege escalation vulnerability that allows non-super-admin user managers with admin.users permission to take over super-admin accounts because Flex user |
+| CVE-2026-116760 | 7.2 | n/a | The The Plus Addons for Elementor – Mega Menu, Header Footer, Post Grid, AI Widgets & Templates plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'replytocom' parameter in all  |
+| CVE-2026-129138 | 7.2 | n/a | The Fluent Forms – Customizable Contact Forms, Survey, Quiz, & Conversational Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via context-insensitive SmartCode substitut |
+| CVE-2026-129331 | 7.2 | n/a | The WPLP Cookie Consent – Cookie Banner & Consent Management for GDPR, CCPA & Google Consent Mode plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'form_data[wpl_datarequest_n |
+| CVE-2026-133402 | 7.2 | n/a | The Events Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '#_CONTACTNAME', '#_CONTACTPHONE' and '#_CONTACTMETA' contact placeholders in versions up to, and including |
+| CVE-2026-137040 | 7.2 | n/a | The 우커머스 포트원 플러그인 (국내 모든 PG를 한 번에) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'reason' parameter in all versions up to, and including, 3.5.0 due to insufficient input sa |
+| CVE-2026-137047 | 7.2 | n/a | The Click to Chat – HoliThemes plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'position' parameter in all versions up to, and including, 4.47 due to insufficient input sanit |
+| CVE-2026-137146 | 7.2 | n/a | The ELEX WooCommerce Request a Quote plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_comments' parameter in all versions up to, and including, 2.4.2 due to insufficien |
+| CVE-2026-142509 | 7.2 | n/a | The InPost PL plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'extensions.inpost.inpost-parcel-locker-id (Store API) / parcel_machine_id (classic)' parameter in all versions  |
+| CVE-2026-97018 | 7.2 | n/a | The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'booking_id' parameter in all versions up to, and inc |
+| CVE-2026-144971 | 7.1 | n/a | compressing before 2.1.4 contains a symlink containment bypass in makeUncompressFn in lib/utils.js that lets attackers plant symlinks pointing outside the extraction root. Attackers can supply a craft |
+| CVE-2026-145026 | 7.1 | n/a | The wasmtime-wasi crate in Wasmtime before 36.0.22, 37.x through 48.x before 48.0.10, 49.x before 49.0.7, and 50.x before 50.0.3 on Windows mis-resolves drive-prefixed path components such as ./C:foo  |
+| CVE-2026-145189 | 7.1 | n/a | Wiki.js 3.0.0 before 3.3.0 contains an authorization bypass vulnerability in backend/api/assets.ts that allows authenticated users to write into denied folders by varying folder path casing. Attackers |
+| CVE-2026-145355 | 7.1 | n/a | Turso AgentFS 0.4.0 through 0.6.4 contains a path traversal vulnerability that allows NFS clients to escape the overlay base directory by supplying absolute or '../' filenames in LOOKUP requests. Atta |
 
 ## GitHub Security Advisories — new since yesterday
 | GHSA | CVE | Severity | Summary |
 |---|---|---|---|
-| GHSA-g85h-c4q5-35jh | CVE-2026-105108 | medium | An OS command injection vulnerability in the diagnostic utilities (Ping6, Tracert, Ping, Tracert6... |
-| GHSA-qwcm-wc76-crjr | CVE-2026-105104 | critical | Use of hard-coded credentials in Elinktek UZ801 4G LTE USB Dongle firmware... |
-| GHSA-73q4-x9m2-5h2r | CVE-2026-144684 | high | postcss-selector-parser before 6.1.6 and 7.x before 7.1.8 contains a denial of service... |
-| GHSA-qqmq-g6p8-m65q | CVE-2026-105103 | critical | A backdoor in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier... |
-| GHSA-q87c-cv36-r3v6 | CVE-2026-144681 | medium | Pydio Cells through 5.1.1 contains an insufficient session expiration vulnerability in the WebDAV... |
-| GHSA-7p6g-5xw5-c5pm | CVE-2026-88713 | low | vexa.ai Vexa before 0.12.27 does not refuse a deployment-internal host, i.e., one that only the... |
-| GHSA-xqxg-mr2g-8qq3 | CVE-2026-80215 | high | Mahara before 25.04.8 and 26.04.2 has a weak password recovery mechanism for a forgotten password. |
-| GHSA-wc46-35fw-qvrc | CVE-2026-105102 | high | An authentication bypass vulnerability in the Boa web interface of BDCOM routers allows... |
-| GHSA-hq5r-7x8f-6p23 | CVE-2026-144683 | high | plv8 through 3.2.5 contains an unbounded stack allocation vulnerability in GetJsonbValue that... |
-| GHSA-4wp7-r684-j4fh | CVE-2026-105101 | high | An OS command injection vulnerability in the ping diagnostic function (InternetState.java) in... |
-| GHSA-crp8-97qg-fr4r | CVE-2026-144682 | medium | Pydio Cells through 5.1.1 contains an authorization flaw in the POST /a/user-meta/search endpoint... |
-| GHSA-gv3c-3v65-jjrx | CVE-2026-144679 | high | Thanos through 0.42.5 contains a path traversal vulnerability in Receive that allows... |
-| GHSA-32x6-89c5-2pvf | CVE-2026-144685 | medium | GitBucket through 4.48.0 contains a stored cross-site scripting vulnerability that allows... |
-| GHSA-chj5-2j3h-6r8f | CVE-2026-144677 | high | Flagsmith 2.215.0 through 2.297.1 contains a credential exposure vulnerability that allows... |
-| GHSA-7x8j-wvgj-hr94 | CVE-2026-144680 | medium | Thanos through 0.42.5 contains an authorization bypass vulnerability in Query that allows... |
-| GHSA-fmxr-mg9m-93jf | CVE-2026-144678 | medium | Flagsmith through 2.297.1 contains an authorization bypass vulnerability that allows... |
-| GHSA-p36q-hrc7-g2pg | CVE-2026-144672 | medium | Kolibri through 0.19.5 contains a path traversal vulnerability that allows malicious channel... |
-| GHSA-7rcm-x7jm-f6j5 | CVE-2026-144668 | medium | Pixelfed through 0.15.2 contains an improper authentication vulnerability in DeleteWorker:... |
-| GHSA-q7jx-87x5-376f | CVE-2026-144665 | high | Supabase Studio before commit 0433eeb5f5cc (supabase/studio Docker image before 2026.06.01-sha... |
-| GHSA-whvv-hvjq-cxf8 | CVE-2026-144664 | medium | MariaDB Server before 10.6.25, 10.7 through 10.11.x before 10.11.16, 11.0 through 11.4.x before... |
-| GHSA-pg54-pcxc-p57g | CVE-2026-144661 | low | Bitwarden browser extension before 2026.2.0 contains an origin validation error in isValidRpId()... |
-| GHSA-g6c2-9gq9-h4x4 | CVE-2026-144663 | high | MariaDB Server before 10.6.25, 10.7 through 10.11.x before 10.11.16, 11.0 through 11.4.x before... |
-| GHSA-74r8-hw92-9jjw | CVE-2026-144667 | low | Immich before 3.4.0 contains an information disclosure vulnerability that allows shared-link key... |
-| GHSA-j7h3-7xch-54p2 | CVE-2026-144673 | high | UVdesk core-framework through 1.1.7 contains a privilege escalation vulnerability that allows... |
-| GHSA-v4v6-gvv3-3pg8 | CVE-2026-144660 | medium | Nextcloud Android app 3.33.0 through 33.0.1 resets the password of a password-protected share to... |
+| GHSA-48jj-vg4p-w8xp | CVE-2026-144052 | medium | Missing Authorization vulnerability in Equalize Digital Accessibility Checker by Equalize Digital... |
+| GHSA-w98p-q6fh-w6x2 | CVE-2026-144057 | medium | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')... |
+| GHSA-qv46-jrgp-h726 | CVE-2026-144055 | medium | Missing Authorization vulnerability in POSIMYTH Innovations UiChemy uichemy allows Exploiting... |
+| GHSA-898h-cvw2-mf79 | CVE-2026-97405 | medium | The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is... |
+| GHSA-f284-fhwr-hxxj | CVE-2026-144915 | medium | A vulnerability was found in Youzan ZanProxy up to 5.1.0. The affected element is the function... |
+| GHSA-w45x-h733-2x6r | CVE-2026-144914 | medium | A vulnerability has been found in Youzan ZanProxy 5.0.0/5.1.0. Impacted is the function... |
+| GHSA-2267-w5fc-rgjr | CVE-2026-142631 | medium | The Payment forms, Buy now buttons, and Invoicing System | GetPaid plugin for WordPress is... |
+| GHSA-qpx6-3h55-73h7 | CVE-2026-141069 | medium | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP... |
+| GHSA-mwxh-q5v4-qx6r | CVE-2026-141419 | medium | The MainWP Child Reports plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site... |
+| GHSA-h8jf-p95x-4w2m | CVE-2026-142462 | medium | The Wp Post Views – WordPress Post views counter plugin for WordPress is vulnerable to Stored... |
+| GHSA-h8xw-9w94-752g | CVE-2026-141065 | medium | Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting... |
+| GHSA-8v38-3p9m-jcq2 | CVE-2026-141067 | medium | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in... |
+| GHSA-r96g-rh3c-cqq2 | CVE-2026-144050 | medium | Missing Authorization vulnerability in HivePress HivePress hivepress allows Exploiting... |
+| GHSA-p689-rh69-r7c8 | CVE-2026-141071 | medium | Missing Authorization vulnerability in Kriesi Enfold enfold.This issue affects Enfold: from n/a... |
+| GHSA-xvhq-rj75-jvrh | CVE-2026-141057 | medium | Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting... |
+| GHSA-5p29-pwh2-5h4w | CVE-2026-141063 | medium | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in... |
+| GHSA-r99g-rwrg-cx3p | CVE-2026-141058 | medium | Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting... |
+| GHSA-cxmh-f33p-cmfg | CVE-2026-141055 | medium | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in... |
+| GHSA-43jc-hphh-p92g | CVE-2026-141064 | medium | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in... |
+| GHSA-r8qm-mqm2-grc6 | CVE-2026-141051 | medium | Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting... |
+| GHSA-3gv7-q93c-q7rq | CVE-2026-140058 | medium | The Falang multilanguage for WordPress plugin for WordPress is vulnerable to Stored Cross-Site... |
+| GHSA-m6g5-5qvp-87r7 | CVE-2026-140027 | medium | The WC – APG NIF/CIF/NIE Field plugin for WordPress is vulnerable to Stored Cross-Site Scripting... |
+| GHSA-ghrq-x5hw-pr8g | CVE-2026-141038 | medium | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in... |
+| GHSA-57p2-gq78-f659 | CVE-2026-139975 | medium | The Compact WP Audio Player plugin for WordPress is vulnerable to Stored Cross-Site Scripting via... |
+| GHSA-766r-5fj4-hw77 | CVE-2026-138539 | medium | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in... |
 
 ## Ransomware — new leak-site victim postings (ransomware.live)
 | Victim | Group | Country | Date |
 |---|---|---|---|
-| Arhaus | emperador | US | 2026-12-03T22:22:29.587655+00:00 |
-| Central Transport | emperador | US | 2026-12-03T21:51:53.568359+00:00 |
-| All Kurier | lamashtu | DE | 2026-12-03T20:36:12.846250+00:00 |
-| TANYA COLLECTIONS | lamashtu | IN | 2026-12-03T20:35:35.830985+00:00 |
-| Daytonfreight | emperador | US | 2026-12-03T21:52:29.786585+00:00 |
-| KW Global Technology | lamashtu | TH | 2026-12-03T19:39:24.130680+00:00 |
-| Cedar Graphics, Inc | interlock | US | 2026-12-03T18:53:41.602731+00:00 |
-| Quarles & Brady | SilentRansomGroup | US | 2026-12-03T18:30:03.145701+00:00 |
-| Genpact | takahashi | US | 2026-12-03T18:03:01.185780+00:00 |
-| CEPAM Lab | Vexy Ransomware | BR | 2026-12-03T18:30:46.223685+00:00 |
-| Cobo Group | everest | SG | 2026-12-03T17:39:02.360646+00:00 |
-| Russell Bedford Colombia | everest | CO | 2026-12-03T17:40:41.360970+00:00 |
-| Roosevelt & Cross | everest |  | 2026-12-03T17:39:41.686828+00:00 |
-| HESQUANDOR | SoulGroup | US | 2026-12-03T14:59:08.519851+00:00 |
-| Harney County | Booba Project | US | 2026-12-03T13:20:36.780474+00:00 |
-| Commercial Mechanical Inc. | Booba Project | US | 2026-12-03T13:20:57.995573+00:00 |
-| Curtis Optometry Clinic | Booba Project | US | 2026-12-03T13:21:19.108500+00:00 |
-| Dover Township, York County, PA | Booba Project | US | 2026-12-03T13:21:40.264537+00:00 |
-| Lincoln Pediatric Dentistry | Booba Project | US | 2026-12-03T13:22:01.283624+00:00 |
-| City of Robinson | Booba Project | US | 2026-12-03T13:22:22.466377+00:00 |
+| Turkish Airlines Business Class Services | SoulGroup | TR | 2026-12-05T04:27:08.151868+00:00 |
+| Ochsner Health | Redwire | US | 2026-12-05T04:25:21.503072+00:00 |
+| Graphic Packaging International | takahashi | US | 2026-12-05T03:43:27.351497+00:00 |
+| Certificate Retrieval System | Nexent Innovations | Spirals | US | 2026-12-05T01:36:09.351926+00:00 |
+| L... G... | SilentRansomGroup |  | 2026-12-04T21:30:22.858791+00:00 |
+| Consolidated Electrical Distributors | takahashi | US | 2026-12-04T20:25:47.979303+00:00 |
+| dubapp.com | Kotik | IE | 2026-12-04T19:52:16.492030+00:00 |
+| Jasper County Remc | play | US | 2026-12-04T19:51:52.230515+00:00 |
+| Bauer Engineering India Private | Global Secret Group | IN | 2026-12-04T19:22:47.194544+00:00 |
+| Company #356 | N0n |  | 2026-12-04T19:09:21.612448+00:00 |
+| Company #355 | N0n | GB | 2026-12-04T19:08:44.343639+00:00 |
+| Company #354 | N0n | GB | 2026-12-04T19:08:07.550283+00:00 |
+| Company #353 | N0n | GB | 2026-12-04T19:07:30.705769+00:00 |
+| Company #352 | N0n | GB | 2026-12-04T19:06:53.819579+00:00 |
+| Company #351 | N0n | GB | 2026-12-04T19:06:16.861574+00:00 |
+| Company #350 | N0n | GB | 2026-12-04T19:05:39.601382+00:00 |
+| Company #349 | N0n |  | 2026-12-04T19:05:00.954477+00:00 |
+| Company #348 | N0n | GB | 2026-12-04T19:04:14.145697+00:00 |
+| Company #347 | N0n | GB | 2026-12-04T19:03:38.318701+00:00 |
+| Company #345 | N0n | GB | 2026-12-04T19:02:24.741076+00:00 |
 
 ## IOCs
 ### ThreatFox (recent, abuse.ch)
@@ -154,72 +156,72 @@ _No data returned this run._
 ### IPsum (IPs flagged by 5+ independent blocklists)
 | IP | Lists flagging it |
 |---|---|
+| 193.47.62.152 | 11 |
 | 193.47.62.153 | 11 |
-| 193.47.62.152 | 10 |
-| 2.57.122.164 | 9 |
+| 2.57.122.166 | 10 |
+| 138.226.239.233 | 10 |
+| 138.226.239.234 | 10 |
+| 193.47.62.149 | 10 |
+| 2.57.122.165 | 9 |
+| 62.60.130.148 | 9 |
 | 93.123.109.181 | 9 |
-| 193.47.62.148 | 9 |
-| 193.47.62.149 | 9 |
-| 195.178.110.78 | 9 |
-| 2.57.121.25 | 8 |
-| 2.57.121.112 | 8 |
-| 2.57.122.165 | 8 |
-| 2.57.122.166 | 8 |
-| 18.116.101.220 | 8 |
-| 35.206.151.143 | 8 |
-| 35.210.11.157 | 8 |
-| 35.210.22.77 | 8 |
-| 35.210.57.153 | 8 |
-| 35.210.71.149 | 8 |
-| 35.210.158.208 | 8 |
-| 35.210.216.67 | 8 |
-| 62.60.130.148 | 8 |
+| 2.57.122.164 | 8 |
+| 71.6.146.186 | 8 |
+| 80.94.92.142 | 8 |
+| 80.94.95.115 | 8 |
+| 102.220.45.186 | 8 |
+| 103.248.120.6 | 8 |
+| 119.204.122.94 | 8 |
+| 167.94.146.57 | 8 |
+| 193.46.255.86 | 8 |
+| 193.47.62.147 | 8 |
+| 193.47.62.148 | 8 |
 
 ### OpenPhish (live phishing URLs)
-- https://aramex.qj-track-au.com/
-- http://aramex.qg-track-au.com/
-- https://yh7746.craftum.io/
-- http://www.pubgtoken.app/
-- https://emaiolproactov.typedream.app/
-- https://flower-fin-4579.typedream.app/
-- http://empowered-sheet-491205.framer.app/
-- https://www.netflixclone-pratham.vercel.app/
-- http://www.netflix-clone-lyart-mu.vercel.app/
-- https://www.netfilx-clone-av.vercel.app/
-- https://www.new-netflix-eight.vercel.app/
-- https://www.netflix-clone-project-10.vercel.app/
-- http://1am1k2amaa.pages.dev/
-- https://splendid-listening-905294.framer.app/
-- https://risa-2506.github.io/Amazon-Clone/orders.html
-- https://cs462343.tw1.ru/irs
-- https://mnclk.com/css/
-- https://comcastbhdj.weebly.com/
-- http://roblox.com.ss/communities/363926328/SHOTERKETU-GIVEAWAYS-FREE-
-- https://yulmarn-biz-skarvund-tremqar.pages.dev/
+- https://s.teaqqr.homes/p/art-thf/jmencser/
+- https://s.teams-ef.com/p/fjbd-cbch/hnpsfjal/
+- http://t9g6e-sn1-42oc-i8e00-02122026-hh.pages.dev/
+- https://latam-promo.vercel.app/
+- https://2023-charter-communications-all-rights-reserved-106131.square.site/
+- https://my-site-101806-108952.square.site/
+- https://mqxvn8p42-z7k3w5t-9j4d6g-vr18.pages.dev/
+- https://att-103830-104993.square.site/
+- https://started-trazur.systeme.io/start
+- https://mybell-box-104044.square.site/
+- http://www.facebook-channel.blogspot.com/
+- https://www.roblox.com.ss/games/126815230666914/Forsaken-Combat?privateServerLinkCode=06233992435126380460316665470075
+- https://www.roblox.com.ss/games/139410450104051/Chat-with-AI-Emiko?privateServerLinkCode=06233992435126380460316665470075
+- https://www.roblox.com.ss/games/100968599141301/4nn1s-PIace?privateServerLinkCode=06233992435126380460316665470075
+- https://bdlrp.com/page/docs
+- https://s.teaqqr.homes/p/ehv-efz/jmencser/
+- https://www.rolex86032.com/
+- https://www.roblox.com.ss/communities/3453437602/condo-community
+- http://pectrax-xx-interface-trustcard.pages.dev/
+- https://allegrolokalnie.dk-oferta75438.sbs/oferta/lego-technic-porsche-911-gt3-rs-42056-komplet-z-pudelkiem--produkt-jest-orginalny-830649
 
 ### PhishStats (recent phishing/malicious URLs, scored)
 | Score | URL |
 |---|---|
-| 6.8 | https://my-site-108192-100902.weeblysite.com/ |
-| 6.8 | https://maxis-r.biz.id/max |
-| 9.3 | https://allegrolokalnie.pl-oferta-7308-8038-8038-8397.sbs/playstation-5-pro-2-pady-i-gry/43hpj6uytfvh |
-| 6.4 | https://zzryfc.com |
-| 6.7 | https://maxis-r.my.id/max |
-| 8.2 | https://comcastbhdj.weebly.com/ |
-| 6.9 | https://dkb-uberprufung.me/ |
-| 5.8 | https://sdlytugong.com |
-| 8.3 | https://splendid-listening-905294.framer.app/ |
-| 8.1 | https://quiet-snow-913992.framer.app/ |
-| 5.2 | https://empowered-sheet-491205.framer.app/ |
-| 6.8 | https://bricsstsarderzs.com/ |
-| 8.1 | https://allegro.pl-oferta-7308-8038-8038-8397.sbs/playstation-5-pro-2-pady-i-gry/43hpj6uytfvh |
-| 6.7 | https://allegrolokalnie.aukcja112.shop |
-| 9.1 | http://allegrolokalnie.dk-oferta70417.sbs |
-| 6.2 | http://allegro.pl-ogloszezenie1248911.shop |
-| 6.8 | https://allegrolokalnie.pl-ogloszezenie1928041.shop |
-| 7.8 | http://allegro.dk-oferta70417.sbs |
-| 6.7 | http://allegrolokalnie.wkupteraz.shop |
-| 7 | http://allegrolokalnie.80931.top |
+| 7.5 | https://allegrolokalnie.pl-2138943.sbs/ |
+| 7.2 | https://a-gossamer.cfd/review/NnFhBgKI |
+| 8 | http://allegro.huntbrand.cfd/v3yx9edk3ptmf |
+| 7.1 | https://a-euphemism.cfd/review/5ugvt4mW |
+| 7.1 | https://a-penumbra.cfd/review/97z41xNP |
+| 6.8 | http://allegro.huntbrand.cfd/ |
+| 6.6 | https://hostgatorcoupon411.com/review/wkt1Dk65 |
+| 8 | http://allegro.districtshine.cfd/ |
+| 5.5 | https://zlq-hy.com/yaSCLttDKbrv |
+| 7.2 | https://a-salient.cfd/review/nYFaFLEY |
+| 4.7 | https://towaysdnn.com |
+| 7.8 | https://bancol-three.vercel.app/ |
+| 8.3 | https://comcastbhdj.weebly.com/authorization.html |
+| 7.8 | https://concave-mercury-608652.framer.app/ |
+| 8.1 | https://att-103830-104993.square.site/ |
+| 8.2 | https://xfinitysigninpages.weebly.com/ |
+| 7.5 | https://prime-factu-43.com/ |
+| 8.2 | https://xfinity-account-access.weebly.com/ |
+| 8.2 | https://onlineepaiy.weebly.com/ |
+| 6.6 | https://m-v-m-next.ellectrical.com/h.u2026/ |
 
 ### SSL Blacklist (abuse.ch — certs tied to malware/botnet C2)
 | SHA1 | Info |
@@ -270,150 +272,133 @@ _No data returned this run._
 ### blocklist.de (recent SSH/mail/web attack sources)
 - 1.1.183.37
 - 1.1.220.166
-- 1.12.207.124
 - 1.12.55.80
 - 1.13.156.111
-- 1.13.79.149
-- 1.14.109.184
 - 1.14.43.237
 - 1.141.32.230
+- 1.15.231.179
 - 1.15.74.33
-- 1.162.233.116
-- 1.179.247.18
-- 1.183.196.196
-- 1.183.196.98
-- 1.192.216.175
+- 1.170.71.196
+- 1.193.60.206
 - 1.20.223.239
 - 1.203.149.250
 - 1.212.225.99
 - 1.214.214.114
 - 1.215.233.74
+- 1.220.198.126
+- 1.222.42.237
+- 1.222.80.212
+- 1.226.84.248
+- 1.234.53.65
 
 ### CINS Army (poorly-rated IPs)
 - 1.10.142.128
 - 1.117.232.51
 - 1.14.3.170
-- 1.15.14.29
+- 1.170.196.184
 - 1.170.251.10
 - 1.189.41.213
 - 1.192.129.106
 - 1.193.63.121
+- 1.193.63.125
+- 1.193.63.156
+- 1.193.63.91
 - 1.198.30.247
 - 1.20.173.47
-- 1.214.29.155
+- 1.223.11.69
+- 1.24.16.106
+- 1.24.16.11
+- 1.24.16.118
 - 1.24.16.121
-- 1.24.16.130
-- 1.24.16.131
-- 1.24.16.136
-- 1.24.16.14
-- 1.24.16.149
-- 1.24.16.162
-- 1.24.16.164
-- 1.24.16.176
+- 1.24.16.124
+- 1.24.16.128
 
 ## News (last ~36h, across outlets)
 ### The Hacker News
-- [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
-- [ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories](https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html)
-- [Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html)
-- [8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware](https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html)
-- [Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html)
-- [Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html)
-- [How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks](https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html)
-- [Patches Take Weeks, Here's What to Do Until Then](https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html)
-- [Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)
-- [Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html)
-- [NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)
-- [Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
-- [Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
+- [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+- [The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)
+- [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+- [Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
+- [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
+- [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
+- [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
+- [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
+- [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
+- [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
+- [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
+- [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
 
 ### BleepingComputer
+- [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+- [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
+- [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
+- [Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
+- [Hackers use 820 YouTube videos to spread Roblox-themed malware](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
+- [OpenEMR healthcare software bugs exploited for credential theft](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
+- [Hackers now exploiting critical Veeam flaws patched in August](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
+- [Meta faces massive EU fine over Facebook, Instagram scam ads](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/)
+- [Woolworths discloses data breach affecting up to 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+- [Hackers exploit new Acronis Backup vulnerability in the wild](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
 - [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
-- [Fake Meta Ads Manager apps in App Store stole Facebook accounts](https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/)
-- [American Bar Association battles AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/)
-- [Critical vBulletin flaw lets attackers run commands without logging in](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/)
-- [Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
-- [How Attackers Are Adapting ClickFix Into Longer Attack Chains](https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/)
-- [Device-code phishing campaign plants rogue devices in 305 Entra tenants](https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/)
-- [Zero-Click attacks in Microsoft 365 Copilot enabled data theft](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/)
-- [UK announces ransomware payment ban for public sector orgs](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/)
-- [Microsoft: November Windows updates break Autodesk cloud sync](https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/)
-- [Port of Rotterdam Authority discloses data breach after cyberattack](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/)
-- [Microsoft: Recent Windows updates cause boot issues on some PCs](https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/)
-- [Osaic Wealth data breach impacts personal info of 3.3 million people](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
-- [Autonomous AI attack targeted Perplexity to steal cloud credentials](https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/)
-- [New TZRat Android malware silently livestreams victims’ screens](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/)
 
 ### Krebs on Security
 _No new items / feed unavailable this run._
 
 ### Dark Reading
-- [Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes](https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought)
-- [Game Consoles, Smartwatches Lurk on Critical Networks](https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks)
-- [UK to Ban Ransom Payments &amp; Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)
-- [What We Missed: 1Password Breached Via GitHub Account](https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account)
-- [Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'](https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms)
-- [Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats](https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats)
-- [Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP](https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp)
+- [Millions of PLCs At Risk From 40 New CODESYS Bugs](https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs)
+- [November's Outages Are a Resilience Wake-up Call](https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call)
+- [Who's Responsible for the AI Agents Running in Your Network?](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network)
+- [Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor](https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor)
 
 ### SecurityWeek
-- [Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt](https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/)
-- [GitHub History Exposes Two Years of Chinese Espionage Orders](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/)
-- [Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography](https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/)
-- [CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO](https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/)
-- [Django Patches ‘Django4Shell’ Flaw Leading to RCE](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)
-- [Accenture Responds to INC Ransomware Group’s Data Theft Claims](https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/)
-- [HPE Patches Critical Flaws in Central On-Premises Platform](https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/)
-- [Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections](https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/)
-- [Aikido Security’s Valuation Climbs to $4B With $370M Funding Round](https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/)
+- [In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities](https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/)
+- [Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday](https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/)
+- [DoorDash User Information Compromised in AI-Assisted Attack](https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/)
+- [Acquia Data Breach Puts Customer Credentials at Risk](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)
+- [JetBrains TeamCity Vulnerability Exploited One Day After Disclosure](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/)
+- [UK Advances Targeted Ransomware Payment Ban](https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/)
+- [F5 Bets $700 Million on AI Agent Security With Zenity Deal](https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/)
+- [Another Acronis Backup Plugin Zero-Day Exploited in Attacks](https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/)
 
 ### The Record
-- [European Commission: Meta likely broke the law by allowing scam ads](https://therecord.media/ec-says-meta-likely-broke-law-scam-ads)
-- [Port of Rotterdam investigating theft of employee data](https://therecord.media/rotterdam-port-cyberattack-data)
-- [Cyberattack on French bank BRED exposes customer data, disrupts transactions](https://therecord.media/france-cyberattack-bred-breach)
-- [UK cyber agency confirms new encryption threat, separate from Anthropic research](https://therecord.media/uk-cryptography-cyber-encryption)
-- [UK moves forward on ransomware ban, waters down reporting requirements](https://therecord.media/ransomware-united-kingdom-ban)
+- [American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days](https://therecord.media/american-bar-extended-website-outage-ai-attacks)
+- [DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment](https://therecord.media/artificial-intelligence-doj-regulation)
+- [DoorDash says AI tools used to steal user data](https://therecord.media/doordash-data-breach-used-ai-tools)
+- [Texas investigating cyberattack on state environmental agency](https://therecord.media/texas-cyberattack-environmental-outage)
+- [Polish public health institute restricts IT access after cyber incident](https://therecord.media/polish-national-public-health-institute-cyber-disruption)
 
 ### Infosecurity Magazine
-- [Lunex Stealer Targets European Hospitality With New Script Chain](https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/)
-- [Ransomware Attacks Hit Record Monthly High in November](https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/)
-- [UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms](https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/)
-- [AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes](https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/)
-- [UK Government Backs Ofcom Crackdown on Social Media Fraud](https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/)
-- [NSA Calls for “Immediate” Transition to Post-Quantum Cryptography](https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/)
+- [DoorDash Hit by AI Attack, Customer Data Breached](https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/)
+- [Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot](https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/)
+- [Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians](https://www.infosecurity-magazine.com/news/woolworths-attack-personal/)
+- [ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program](https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/)
 
 ### CyberScoop
-- [Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping](https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/)
-- [House Dems foreshadow an aggressive tone on AI, regulation](https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/)
-- [NSA urges faster move to quantum-resistant encryption](https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/)
+- [Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients](https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/)
+- [NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption](https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/)
+- [F5 to buy AI agent security firm Zenity for about $700 million](https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/)
 
 ### Cisco Talos
-- [The Good Chocolate](https://blog.talosintelligence.com/the-good-chocolate/)
-- [Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/)
+_No new items / feed unavailable this run._
 
 ### Unit 42 (Palo Alto)
-- [The Risk of Consumer-to-Corporate Re-Sent Emails](https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/)
-- [Perspectives on the Cryptographic Threat Horizon](https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/)
+_No new items / feed unavailable this run._
 
 ### Microsoft Security Blog
-- [What’s new in Microsoft Security: December 2026](https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/)
-- [Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/)
+_No new items / feed unavailable this run._
 
 ### Google Cloud Threat Intel
 _No new items / feed unavailable this run._
 
 ### SANS Internet Storm Center
+- [Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)](https://isc.sans.edu/diary/rss/33576)
 - [ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)](https://isc.sans.edu/diary/rss/33574)
-- ['Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)](https://isc.sans.edu/diary/rss/33568)
-- [&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)](https://isc.sans.edu/diary/rss/33546)
-- [ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)](https://isc.sans.edu/diary/rss/33572)
-- [SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)](https://isc.sans.edu/diary/rss/33570)
-- [When a "significant" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)](https://isc.sans.edu/diary/rss/33562)
 
 ### Securelist (Kaspersky)
-- [From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia](https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/)
+_No new items / feed unavailable this run._
 
 ### CrowdStrike Blog
+- [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
 - [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
 - [CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/)
 - [Beyond the Container: Securing Kubernetes from Audit Logs to Runtime](https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/)
@@ -423,10 +408,9 @@ _No new items / feed unavailable this run._
 - [How Session Token Theft Works and How CrowdStrike Stops It](https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/)
 - [At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On](https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/)
 - [Securing Employees&rsquo; AI Use Requires a Unified Architecture](https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/)
-- [CrowdStrike Accelerates the Shift to the Agentic SOC](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/)
 
 ### FortiGuard Threat Signal
-_No new items / feed unavailable this run._
+- [NSA Post-Quantum Cryptography Advisory](https://fortiguard.fortinet.com/threat-signal-report/6690)
 
 ## Fetch issues this run
 - https://urlhaus.abuse.ch/downloads/csv_recent/ -> 410 Client Error: Gone for url: https://urlhaus.abuse.ch/downloads/csv_recent/
