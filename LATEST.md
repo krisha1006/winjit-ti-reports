@@ -1,367 +1,288 @@
-# Winjit Daily TI Digest — 2026-12-09
+# Winjit Daily TI Digest — 2026-12-10
 
-_Auto-generated. Window: last ~24h. Fetched at 2026-12-09T16:11:49.793692+00:00Z_
+_Auto-generated. Window: last ~24h. Fetched at 2026-12-10T17:53:24.847809+00:00Z_
 
-**At a glance:** 0 new KEV · 297 new HIGH/CRITICAL CVEs · 25 new GitHub advisories · 20 new ransomware victims posted
+**At a glance:** 9 new KEV · 199 new HIGH/CRITICAL CVEs · 25 new GitHub advisories · 20 new ransomware victims posted
 _Note: CISA KEV, NVD, GitHub Advisories and ransomware.live are genuinely "new since yesterday." The IOC blocklists below (Spamhaus DROP, blocklist.de, CINS Army, IPsum, SSL Blacklist, Feodo Tracker) are current full-list snapshots from each provider, not day-over-day diffs -- expect a lot of overlap with yesterday's report there, that's expected, not a bug._
 
 ## CISA KEV — newly added actively-exploited CVEs
-_No new KEV entries in this window._
+| CVE | Vendor | Product | Name | Ransomware use | Required action |
+|---|---|---|---|---|---|
+| CVE-2026-136858 | JetBrains | TeamCity | JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-147577 | Fortinet | FortiAnalyzer and FortiManager | Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-0342 | Palo Alto Networks | PAN-OS | Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-23871 | Meta Platforms | WhatsApp | Meta Platforms WhatsApp Improper Input Validation Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-52910 | Linux | Kernel | Linux Kernel BPF Reuseport Race Condition Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-142748 | Microsoft | .NET Framework | Microsoft .NET Framework Code Injection Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-145717 | F5 | BIG-IP APM | F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-144435 | F5 | AI Guardrails and Red Team | F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
+| CVE-2026-131530 | Cisco | Secure Email Gateway | Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability | Unknown | Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. |
 
 ## NVD — new HIGH/CRITICAL CVEs published
 _Sorted by CVSS (highest first). EPSS = probability of real-world exploitation in the next 30 days (FIRST.org)._
 | CVE | CVSS | EPSS | Description |
 |---|---|---|---|
-| CVE-2026-120171 | 10.0 | 0.6% | A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perf |
-| CVE-2026-146730 | 9.9 | 0.6% | A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads t |
-| CVE-2026-141501 | 9.9 | 1.6% | Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A l |
-| CVE-2026-147356 | 9.9 | 0.8% | A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpI |
-| CVE-2026-147357 | 9.9 | 0.8% | A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. Executing a manipula |
-| CVE-2026-147358 | 9.9 | 0.8% | A security vulnerability has been detected in Edimax BR-6478AC 1.23. This issue affects the function formiNICbasic of the file /goform/formiNICbasic of the component POST Request Handler. The manipula |
-| CVE-2026-147360 | 9.9 | 0.8% | A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation o |
-| CVE-2026-146462 | 9.8 | 0.6% | The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete da |
-| CVE-2026-137830 | 9.8 | 0.9% | HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware pa |
-| CVE-2026-143944 | 9.8 | 0.6% | HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can |
-| CVE-2026-147374 | 9.8 | 0.7% | tgt through 1.0.99 contains a heap buffer overflow in iscsi_rx_handler()/do_recv() in usr/iscsi/iscsid.c that allows logged-in initiators to overwrite heap memory. Attackers can send Logout, Task Mana |
-| CVE-2026-76636 | 9.8 | 1.0% | Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function  |
-| CVE-2026-118158 | 9.8 | 5.5% | Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-128173 | 9.8 | 4.7% | Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-145700 | 9.8 | 1.6% | Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-147579 | 9.8 | 0.9% | AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $re |
-| CVE-2026-109470 | 9.6 | 1.7% | Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-141165 | 9.6 | 5.2% | Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result in arbitrary code execution. An attacker could exploit this vulnerability over the network. Exploitation of t |
-| CVE-2026-132874 | 9.6 | 1.0% | Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerabili |
-| CVE-2026-132573 | 9.3 | 1.0% | Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. |
-| CVE-2026-141475 | 9.3 | 1.8% | Dreamweaver Desktop is affected by an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability that could result in arbitrary code execution in the cont |
-| CVE-2026-120172 | 9.1 | 1.1% | SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a cra |
-| CVE-2026-141500 | 9.0 | 1.3% | Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. |
-| CVE-2026-118155 | 8.8 | 0.9% | Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network. |
-| CVE-2026-122205 | 8.8 | 1.9% | Heap-based buffer overflow in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122208 | 8.8 | 0.8% | Heap-based buffer overflow in Windows Remote Desktop allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122481 | 8.8 | 0.8% | Heap-based buffer overflow in Microsoft Trace Data Helper allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122505 | 8.8 | 0.8% | Double free in Windows EAP-TTLS allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122539 | 8.8 | 0.3% | Heap-based buffer overflow in Console Window Host allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122597 | 8.8 | 0.8% | Off-by-one error in Internet Explorer allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122599 | 8.8 | 0.8% | Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122600 | 8.8 | 0.8% | Untrusted pointer dereference in Internet Explorer allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122612 | 8.8 | 0.9% | Heap-based buffer overflow in Windows Remote Desktop Licensing Service allows an authorized attacker to elevate privileges over a network. |
-| CVE-2026-122613 | 8.8 | 1.1% | Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122618 | 8.8 | 0.8% | Improper privilege management in Microsoft Office Excel allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122630 | 8.8 | 0.7% | Use after free in Windows Remote Assistance allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122709 | 8.8 | 0.4% | Use after free in Windows Media allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122732 | 8.8 | 0.9% | Relative path traversal in Visual Studio allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122744 | 8.8 | 0.8% | Improper access control in Windows AppX Deployment Service allows an unauthorized attacker to bypass a security feature over a network. |
-| CVE-2026-122767 | 8.8 | 0.4% | Improper link resolution before file access ('link following') in Windows Hyper-V allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122789 | 8.8 | 0.8% | Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-124095 | 8.8 | 0.8% | Improper access control in Windows DNS allows an authorized attacker to perform spoofing over a network. |
-| CVE-2026-124242 | 8.8 | 0.9% | Missing authentication for critical function in SQL Server allows an authorized attacker to elevate privileges over a network. |
-| CVE-2026-130145 | 8.8 | 0.8% | Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-141674 | 8.8 | 0.6% | Improper isolation or compartmentalization in Microsoft PowerShell allows an authorized attacker to bypass a security feature locally. |
-| CVE-2026-142657 | 8.8 | 1.4% | Improper control of generation of code ('code injection') in Microsoft PowerShell allows an authorized attacker to bypass a security feature locally. |
-| CVE-2026-145706 | 8.8 | 0.7% | Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-147590 | 8.8 | 1.8% | D-Link DIR-816L firmware through 2.06b09_beta contains an OS command injection vulnerability in the SharePort WebAccess GetDirectServer handler of fileaccess.cgi. Authenticated WebAccess users can app |
-| CVE-2026-132868 | 8.8 | 1.6% | Adobe Experience Manager Forms JEE is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged a |
-| CVE-2026-132869 | 8.8 | 0.7% | Adobe Experience Manager Forms JEE is affected by an Incorrect Authorization vulnerability that could result in a security feature bypass. A low-privileged attacker could exploit this vulnerability to |
-| CVE-2026-144223 | 8.6 | 0.3% | An unauthenticated local process, when accessing the embedded WebView debugging interface in the Autodesk Fusion desktop application, can trigger an Improper Access Control vulnerability. A malicious  |
-| CVE-2026-141161 | 8.6 | 0.3% | Dreamweaver Desktop is affected by a Path Traversal vulnerability that could result in arbitrary code execution. Exploitation of this issue requires user interaction in that a victim must open a malic |
-| CVE-2026-141162 | 8.6 | 0.4% | Dreamweaver Desktop is affected by an Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') vulnerability that could result in arbitrary code execution in the context  |
-| CVE-2026-138017 | 8.6 | 0.4% | Acrobat Reader is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker c |
-| CVE-2026-140209 | 8.6 | 0.7% | Acrobat Reader is affected by an Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution') vulnerability that could result in arbitrary code execution in the context of |
-| CVE-2026-103566 | 8.2 | 0.4% | Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-116711 | 8.2 | 0.4% | Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-118281 | 8.2 | 0.4% | Improper handling of length parameter inconsistency in Windows Hyper-V allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-119973 | 8.2 | 0.4% | Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122215 | 8.2 | 0.7% | Double free in Windows Cryptographic Services allows an authorized attacker to execute code locally. |
-| CVE-2026-122632 | 8.2 | 0.4% | Improper authorization in Console Window Host allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-139932 | 8.2 | 1.1% | Incomplete comparison with missing factors in Visual Studio Code allows an unauthorized attacker to bypass a security feature over a network. |
-| CVE-2026-89109 | 8.1 | 0.5% | SAP NetWeaver Application Server ABAP and ABAP Platform do not perform sufficient authorization checks within certain internal components. An attacker with low privileges and specific remote-enabled a |
-| CVE-2026-135681 | 8.1 | 0.2% | The web server of the affected products does not implement sufficient request-origin verification for previous web pages AWP parameter-write operations. An attacker could exploit this by enticing a lo |
-| CVE-2026-144222 | 8.1 | 0.6% | A maliciously crafted script or add-in, when executed in the Autodesk Fusion desktop application, can trigger an Exposed Dangerous Method or Function vulnerability through an exposed text command. A m |
-| CVE-2026-76638 | 8.1 | 2.8% | Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an OS command injection vulnerability in the api/session/fa_auth.php two-fa |
-| CVE-2026-121666 | 8.1 | 1.2% | Missing authentication for critical function in Azure CycleCloud allows an unauthorized attacker to elevate privileges over a network. |
-| CVE-2026-122199 | 8.1 | 0.7% | Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine |
-| CVE-2026-122206 | 8.1 | 0.7% | Use after free in Windows DNS allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122207 | 8.1 | 0.7% | Use after free in Windows DNS allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122217 | 8.1 | 0.7% | Improper authentication in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network. |
-| CVE-2026-122275 | 8.1 | 0.7% | Heap-based buffer overflow in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network. |
-| CVE-2026-122277 | 8.1 | 0.7% | Use after free in Windows Hyper-V allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122283 | 8.1 | 0.7% | Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network. |
-| CVE-2026-122781 | 8.1 | 0.7% | Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-132584 | 8.1 | 0.7% | Unprotected alternate channel in Skype for Business allows an authorized attacker to perform spoofing over a network. |
-| CVE-2026-122376 | 8.1 | 0.9% | Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to gain  |
-| CVE-2026-127033 | 8.1 | 0.9% | Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to gain  |
-| CVE-2026-144308 | 8.0 | 0.4% | A maliciously crafted webpage, when visited by a user with the Autodesk Fusion desktop application running, can trigger an Information Exposure vulnerability in the application's local WebSocket servi |
-| CVE-2026-122783 | 8.0 | 1.3% | Incorrect authorization in Microsoft Teams for Android allows an authorized attacker to elevate privileges over a network. |
-| CVE-2026-128160 | 8.0 | 0.7% | Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network. |
-| CVE-2026-141167 | 7.9 | 0.3% | Dreamweaver Desktop is affected by an Incorrect Authorization vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to gain unauthorized read access |
-| CVE-2026-121005 | 7.8 | 0.3% | A vulnerability has been identified in Tecnomatix Plant Simulation V2504 (All versions < V2504.0021), Tecnomatix Plant Simulation V2606 (All versions < V2606.0008). The affected application does not p |
-| CVE-2026-147288 | 7.8 | 0.2% | RT-Thread through 5.3.0 contains a type confusion vulnerability in mqueue.c that allows local RT-Smart user processes to read and write kernel memory by passing non-mqueue descriptors to mq_*() functi |
-| CVE-2026-147291 | 7.8 | 0.3% | RT-Thread through 5.3.0 contains a use-after-free vulnerability in the Serial V2 driver where rt_serial_rx_disable() and rt_serial_tx_disable() wake blocked threads then free RX/TX FIFOs. A local RT-S |
-| CVE-2026-21377 | 7.8 | 0.3% | Memory corruption while processing video decryption in a trusted app. |
-| CVE-2026-66120 | 7.8 | 0.3% | Memory Corruption when processing AXI path data in camera driver due to insufficient validation of path data type leading to negative array index calculation. |
-| CVE-2026-66121 | 7.8 | 0.3% | Memory Corruption when destroying FastRPC contexts by client ID due to continued access of freed context entry during iteration. |
-| CVE-2026-66125 | 7.8 | 0.3% | Memory Corruption when parsing XML configuration data with an unbounded number of configurations exceeding the maximum allowed limit. |
-| CVE-2026-66126 | 7.8 | 0.1% | Memory Corruption when retrieving DSP attributes on a DMA buffer handle due to uninitialized domain file context causing out-of-bounds read. |
-| CVE-2026-66127 | 7.8 | 0.1% | Memory Corruption when processing LTM configuration tables from an XML file with invalid table length values exceeding defined array bounds or set to zero. |
-| CVE-2026-66131 | 7.8 | 0.3% | Memory Corruption when processing socket connection requests due to use-after-free of DNS resolved address during network connect operation. |
-| CVE-2026-66136 | 7.8 | 0.3% | Memory Corruption when processing a block read IOCTL request due to missing validation of user-controlled data size field leading to out-of-bounds memory read in PMIC driver. |
-| CVE-2026-66137 | 7.8 | 0.3% | Memory Corruption when processing command line input containing consecutive whitespace characters during display operations. |
-| CVE-2026-79998 | 7.8 | 0.3% | Memory Corruption when processing memory mapping requests with zero-size allocation during pool memory operations. |
-| CVE-2026-80002 | 7.8 | 0.3% | Memory Corruption when processing GPU memory entries during speculative page faults without holding the memory map lock. |
-| CVE-2026-80004 | 7.8 | 0.1% | Memory corruption while processing operations in KGSL driver. |
-| CVE-2026-122201 | 7.8 | 0.6% | Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122280 | 7.8 | 0.6% | Double free in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122284 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Update Stack allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122295 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122511 | 7.8 | 0.3% | Protection mechanism failure in Windows Defender Application Control (WDAC) allows an authorized attacker to bypass a security feature locally. |
-| CVE-2026-122514 | 7.8 | 0.3% | Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122517 | 7.8 | 0.3% | Out-of-bounds read in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122530 | 7.8 | 0.3% | Heap-based buffer overflow in Storage Port Driver allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122535 | 7.8 | 0.3% | Use after free in Windows Network Setup Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122541 | 7.8 | 0.3% | Double free in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122553 | 7.8 | 0.3% | Use of uninitialized resource in Microsoft Office allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122560 | 7.8 | 0.3% | Use after free in Windows Host Guardian Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122563 | 7.8 | 0.3% | Use after free in Windows MultiPoint Services allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122566 | 7.8 | 0.3% | Heap-based buffer overflow in Windows exFAT File System allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122573 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Imaging Component allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122577 | 7.8 | 0.3% | Use after free in Windows Services and Controller App allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122589 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122594 | 7.8 | 0.3% | Stack-based buffer overflow in Windows Event Logging Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122614 | 7.8 | 0.3% | Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122636 | 7.8 | 0.3% | Use of uninitialized resource in Windows DWM Core Library allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122645 | 7.8 | 0.3% | Untrusted pointer dereference in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122677 | 7.8 | 0.3% | Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122682 | 7.8 | 0.3% | Use after free in Windows Web Platform Storage allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122683 | 7.8 | 0.3% | Improper null termination in Windows COM+ Event System Service allows an authorized attacker to disclose information locally. |
-| CVE-2026-122688 | 7.8 | 0.3% | Stack-based buffer overflow in Windows NTFS allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122690 | 7.8 | 0.3% | Heap-based buffer overflow in Windows PKU2U allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122696 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Audio Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122705 | 7.8 | 0.3% | Integer overflow or wraparound in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122706 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Autopilot allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122711 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Win32K allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122714 | 7.8 | 0.3% | Untrusted pointer dereference in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122722 | 7.8 | 0.3% | Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122738 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122742 | 7.8 | 0.3% | Heap-based buffer overflow in Windows CoreShell allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122754 | 7.8 | 0.3% | Out-of-bounds read in Windows Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122769 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122786 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122791 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122798 | 7.8 | 0.3% | No cwe for this issue in Windows Biometric Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122801 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Win32K allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122804 | 7.8 | 0.5% | Stack-based buffer overflow in Microsoft Office Visio allows an unauthorized attacker to execute code locally. |
-| CVE-2026-122805 | 7.8 | 0.3% | Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122819 | 7.8 | 0.4% | Improper link resolution before file access ('link following') in Servicing Stack Updates allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122821 | 7.8 | 0.3% | Integer underflow (wrap or wraparound) in Windows NTFS allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122829 | 7.8 | 0.3% | Use after free in Windows Autopilot allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122837 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122842 | 7.8 | 0.3% | Untrusted pointer dereference in Windows Autopilot allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122843 | 7.8 | 0.3% | Heap-based buffer overflow in Windows Remote Procedure Call allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-128171 | 7.8 | 0.3% | Use after free in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-145703 | 7.8 | 0.4% | Improper link resolution before file access ('link following') in Content Delivery Manager allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-145704 | 7.8 | 0.4% | Improper link resolution before file access ('link following') in Winlogon allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-141160 | 7.8 | 0.4% | Dreamweaver Desktop is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. An attac |
-| CVE-2026-141166 | 7.8 | 1.1% | Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability  |
-| CVE-2026-141169 | 7.8 | 0.3% | Dreamweaver Desktop is affected by a Stack-based Buffer Overflow vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires use |
-| CVE-2026-138022 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140061 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds read vulnerability when parsing a crafted file, which could result in a read past the end of an allocated memory structure. An attacker could leverage th |
-| CVE-2026-140140 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140143 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140158 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140167 | 7.8 | 0.4% | Acrobat Reader is affected by a Use After Free vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in t |
-| CVE-2026-140169 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140172 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140185 | 7.8 | 0.4% | Acrobat Reader is affected by a Use After Free vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in t |
-| CVE-2026-140195 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140198 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140200 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140203 | 7.8 | 0.4% | Acrobat Reader is affected by a Stack-based Buffer Overflow vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user int |
-| CVE-2026-140208 | 7.8 | 0.3% | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interactio |
-| CVE-2026-140215 | 7.8 | 0.3% | Acrobat Reader is affected by an Uncontrolled Search Path Element vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploi |
-| CVE-2026-125727 | 7.7 | 0.7% | Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary file system read. A low-privileged attacke |
-| CVE-2026-125728 | 7.7 | 0.7% | Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary file system read. A low-privileged attacke |
-| CVE-2026-147277 | 7.6 | 0.5% | ProcessWire before 3.0.260 contains a stored cross-site scripting vulnerability in AdminThemeUikit main.js that lets authenticated page editors inject script via page titles. Labels longer than 30 cha |
-| CVE-2026-132875 | 7.6 | 0.8% | Adobe Experience Manager Forms JEE is affected by a stored Cross-Site Scripting (XSS) vulnerability that could result in a security feature bypass. A low-privileged attacker could exploit this vulnera |
-| CVE-2026-66769 | 7.5 | 0.8% | SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain cryptographic handshake requests. An unauthenticated attacker could send such input to trigger an  |
-| CVE-2026-89123 | 7.5 | 0.5% | SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted requ |
-| CVE-2026-136162 | 7.5 | 1.0% | The BRCV SFB of the affected products does not properly validate incoming data. This could allow a remote unauthenticated attacker to disrupt device communication and cause a denial-of-service conditi |
-| CVE-2026-33859 | 7.5 | 0.5% | A vulnerability has been identified in Polarion V2506 (All versions < V2506.2512). Affected application is vulnerable to denial of service attack. An unauthenticated attacker could cause the ZooKeeper |
-| CVE-2026-147268 | 7.5 | 1.0% | InternLM LMDeploy 0.12.3 through 0.18.0 contains an uncontrolled resource consumption vulnerability that allows remote attackers to remove the video frame-sampling limit by supplying media_io_kwargs.v |
-| CVE-2026-147270 | 7.5 | 1.0% | InternLM LMDeploy through 0.18.0 contains an uncontrolled resource consumption vulnerability in _load_http_url() that allows unauthenticated remote attackers to exhaust server memory by supplying a me |
-| CVE-2026-66123 | 7.5 | 0.6% | Transient DOS when processing malformed transmit power envelope information elements in WiFi beacon frames due to insufficient bounds checking on power level count leading to heap out-of-bounds write. |
-| CVE-2026-66124 | 7.5 | 0.6% | Transient DOS when processing a malformed UHR Operation information element with an undersized payload in a crafted management frame from a proximate AP. |
-| CVE-2026-66128 | 7.5 | 0.6% | Transient DOS when unencrypted spoofed management messages are accepted from a man-in-the-middle over powerline network causing station to leave the network or corrupting bridge tables. |
-| CVE-2026-66129 | 7.5 | 0.6% | Transient DOS when processing a malformed sub-IE with an invalid content length inside a Non-Transmitting BSSID Profile of an MBSSID Information Element in a crafted management frame. |
-| CVE-2026-66130 | 7.5 | 0.6% | Transient DOS when processing a malformed Transmit Power Envelope Information Element in beacon or probe response messages due to out-of-bounds read/write. |
-| CVE-2026-116709 | 7.5 | 0.3% | Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-118121 | 7.5 | 0.6% | Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-118284 | 7.5 | 0.6% | Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122200 | 7.5 | 0.3% | Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122202 | 7.5 | 1.5% | Use after free in Windows Local Security Authority (LSA) allows an authorized attacker to execute code over a network. |
-| CVE-2026-122203 | 7.5 | 0.3% | Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122209 | 7.5 | 0.6% | Release of invalid pointer or reference in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122212 | 7.5 | 0.3% | Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122213 | 7.5 | 1.4% | Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122214 | 7.5 | 0.3% | Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122216 | 7.5 | 0.2% | Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122218 | 7.5 | 0.6% | Use after free in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122219 | 7.5 | 0.6% | Heap-based buffer overflow in Windows GDI+ allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122273 | 7.5 | 0.6% | Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122278 | 7.5 | 0.3% | Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122492 | 7.5 | 0.5% | Use after free in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122519 | 7.5 | 1.0% | Untrusted pointer dereference in Windows DNS allows an unauthorized attacker to disclose information over a network. |
-| CVE-2026-122622 | 7.5 | 0.7% | Use after free in Windows Cred SSProvider Protocol allows an authorized attacker to elevate privileges over a network. |
-| CVE-2026-122687 | 7.5 | 0.5% | Time-of-check time-of-use (toctou) race condition in Windows PowerShell allows an authorized attacker to elevate privileges over a network. |
-| CVE-2026-122772 | 7.5 | 0.6% | Heap-based buffer overflow in Telnet Client allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122793 | 7.5 | 0.6% | Access of resource using incompatible type ('type confusion') in Windows DNS allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-122825 | 7.5 | 1.2% | Allocation of resources without limits or throttling in Windows HTTP Protocol Stack allows an unauthorized attacker to deny service over a network. |
-| CVE-2026-128183 | 7.5 | 0.7% | Improper authorization in Windows IIS allows an authorized attacker to perform tampering over a network. |
-| CVE-2026-129191 | 7.5 | 1.1% | Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network. |
-| CVE-2026-129197 | 7.5 | 0.3% | No cwe for this issue in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-130218 | 7.5 | 1.0% | Out-of-bounds read in Microsoft Office Visio allows an unauthorized attacker to disclose information over a network. |
-| CVE-2026-134114 | 7.5 | 1.2% | Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network. |
-| CVE-2026-145705 | 7.5 | 1.3% | Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network. |
-| CVE-2026-145709 | 7.5 | 0.4% | Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over an adjacent network. |
-| CVE-2026-147585 | 7.5 | 0.7% | JaVers javers-persistence-redis 7.8.0 contains a deserialization of untrusted data vulnerability in JaversRedisRepository.getHeadId() that passes the raw jv_head_id Redis key value to SerializationUti |
-| CVE-2026-121275 | 7.5 | 0.8% | Adobe Experience Manager Forms JEE is affected by a Missing Authentication for Critical Function vulnerability that could result in a security feature bypass. An attacker could exploit this vulnerabil |
-| CVE-2026-147279 | 7.4 | 0.7% | Atom through 7.0 contains an authorization bypass vulnerability in the Custom Components API that allows attackers to access other users' private components by supplying a victim's ID in the user_id q |
-| CVE-2026-122185 | 7.4 | 0.7% | Improper validation of certificate with host mismatch in Microsoft QUIC allows an unauthorized attacker to perform spoofing over a network. |
-| CVE-2026-122187 | 7.4 | 0.7% | Improper certificate validation in Microsoft QUIC allows an unauthorized attacker to perform spoofing over a network. |
-| CVE-2026-132578 | 7.4 | 0.9% | Improper certificate validation in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network. |
-| CVE-2026-132587 | 7.4 | 0.4% | Improper verification of cryptographic signature in Skype for Business allows an unauthorized attacker to perform spoofing over a network. |
-| CVE-2026-133284 | 7.4 | 0.5% | Improper check for certificate revocation in .NET allows an unauthorized attacker to bypass a security feature over a network. |
-| CVE-2026-121274 | 7.4 | 1.4% | Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could result in privilege escalation. An attacker could leverage this vulnerability to gain ele |
-| CVE-2026-25296 | 7.3 | 0.3% | Transient DOS while processing multiple concurrent client registration attempts in the trustzone. |
-| CVE-2026-122642 | 7.3 | 0.4% | Heap-based buffer overflow in Windows AppX Deployment Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-130141 | 7.3 | 0.7% | Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network. |
-| CVE-2026-130191 | 7.3 | 0.7% | Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network. |
-| CVE-2026-130201 | 7.3 | 0.7% | Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network. |
-| CVE-2026-147354 | 7.3 | 0.7% | A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function get_user_from_headers of the file packages/dbgpt-serve/src/dbgpt_serve/utils/auth.py o |
-| CVE-2026-140210 | 7.3 | 0.2% | Acrobat Reader is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain limited read access |
-| CVE-2026-116713 | 7.2 | 0.4% | Null pointer dereference in Windows Hyper-V allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-147571 | 7.2 | 0.5% | llm-d-router 0.4.0 through 1.1.0 contains a server-side request forgery vulnerability in the P/D routing sidecar because --enable-ssrf-protection defaults to false. Unauthenticated attackers reaching  |
-| CVE-2026-147588 | 7.2 | 1.4% | Erugo before 0.4.0 contains a server-side template injection vulnerability in EmailTemplatesController::updateTemplate that allows authenticated administrators to inject Twig code into email template  |
-| CVE-2026-122777 | 7.1 | 0.3% | Concurrent execution using shared resource with improper synchronization ('race condition') in Windows DHCP Server allows an unauthorized attacker to execute code over an adjacent network. |
-| CVE-2026-128164 | 7.1 | 0.5% | Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network. |
-| CVE-2026-132585 | 7.1 | 0.9% | Authentication bypass by spoofing in Skype for Business allows an authorized attacker to perform spoofing over a network. |
-| CVE-2026-79997 | 7.0 | 0.2% | Memory Corruption when processing FastRPC requests due to incorrect handle type being passed during buffer address updates. |
-| CVE-2026-105555 | 7.0 | 0.3% | Integer underflow (wrap or wraparound) in Windows Maps allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-105730 | 7.0 | 0.3% | Use after free in Windows Subsystem for Linux allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-109458 | 7.0 | 0.3% | Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122272 | 7.0 | 0.2% | Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally. |
-| CVE-2026-122294 | 7.0 | 0.3% | Double free in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122478 | 7.0 | 0.3% | Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122479 | 7.0 | 0.2% | Use after free in Windows Push Notification Core allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122487 | 7.0 | 0.2% | Use after free in Windows CD-ROM Driver allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122490 | 7.0 | 0.2% | Use after free in Windows Filtering Platform (WFP) allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122497 | 7.0 | 0.3% | Untrusted pointer dereference in Microsoft Bluetooth Driver allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122499 | 7.0 | 0.3% | Use after free in Windows Bluetooth Port Driver allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122506 | 7.0 | 0.3% | Use after free in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122510 | 7.0 | 0.2% | Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122516 | 7.0 | 0.3% | Stack-based buffer overflow in Windows DNS allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122520 | 7.0 | 0.3% | Use after free in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122528 | 7.0 | 0.2% | Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122537 | 7.0 | 0.2% | Use after free in Windows NTFS allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122538 | 7.0 | 0.3% | Use after free in Windows LUAFV allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122547 | 7.0 | 0.3% | Use after free in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122549 | 7.0 | 0.3% | Integer overflow or wraparound in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122555 | 7.0 | 0.3% | Null pointer dereference in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122572 | 7.0 | 0.2% | Concurrent execution using shared resource with improper synchronization ('race condition') in Windows GDI allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122580 | 7.0 | 0.3% | Heap-based buffer overflow in Windows GDI allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122585 | 7.0 | 0.3% | Use after free in Windows MIDI Service Module allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122588 | 7.0 | 0.3% | Use after free in Windows MIDI Service Module allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122590 | 7.0 | 0.3% | Use after free in Winlogon allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122591 | 7.0 | 0.3% | Use after free in Windows exFAT File System allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122615 | 7.0 | 0.3% | Use after free in Windows Portable Device File System Driver allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122616 | 7.0 | 0.3% | Heap-based buffer overflow in Windows USB Driver allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122626 | 7.0 | 0.2% | Use after free in Windows Wireless Networking allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122638 | 7.0 | 0.3% | Use after free in Windows PushToInstall Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122643 | 7.0 | 0.3% | Improper link resolution before file access ('link following') in Windows Connected User Experiences and Telemetry allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122649 | 7.0 | 0.3% | Heap-based buffer overflow in Windows Wired AutoConfig Service allows an authorized attacker to execute code locally. |
-| CVE-2026-122694 | 7.0 | 0.2% | Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122704 | 7.0 | 0.3% | Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122713 | 7.0 | 1.7% | Improper authorization in Microsoft ActiveX Installer Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122716 | 7.0 | 0.2% | Use after free in Microsoft Windows Search Component allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122717 | 7.0 | 0.3% | Heap-based buffer overflow in Windows Connected User Experiences and Telemetry allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122725 | 7.0 | 0.2% | Use after free in Windows Installer allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122737 | 7.0 | 0.2% | Concurrent execution using shared resource with improper synchronization ('race condition') in Windows User Manager Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122739 | 7.0 | 0.3% | Heap-based buffer overflow in Windows Win32K allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122743 | 7.0 | 0.3% | Use after free in Windows Group Policy allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122745 | 7.0 | 0.2% | Improper input validation in Windows Shell allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122756 | 7.0 | 0.3% | Integer underflow (wrap or wraparound) in Windows Kernel allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122762 | 7.0 | 0.3% | Use after free in Windows Registry allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122770 | 7.0 | 0.3% | Use after free in Windows Connected User Experiences and Telemetry allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122771 | 7.0 | 0.3% | Untrusted pointer dereference in Windows DHCP Client allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122779 | 7.0 | 0.3% | Use after free in Windows Assigned Access allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122780 | 7.0 | 0.3% | Use after free in Windows Compatibility Inventory Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122787 | 7.0 | 0.3% | Integer overflow or wraparound in Windows Biometric Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122802 | 7.0 | 0.3% | Use after free in Windows Autopilot allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122810 | 7.0 | 0.3% | Use after free in Windows Autopilot allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122813 | 7.0 | 0.2% | Use after free in Windows Autopilot allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122820 | 7.0 | 0.3% | Use after free in Windows Autopilot allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122823 | 7.0 | 0.3% | Use after free in Windows Autopilot allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122839 | 7.0 | 0.3% | Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122840 | 7.0 | 0.2% | Use after free in Windows Win32K allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122845 | 7.0 | 0.2% | Time-of-check time-of-use (toctou) race condition in Servicing Stack Updates allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-122846 | 7.0 | 0.2% | Concurrent execution using shared resource with improper synchronization ('race condition') in Windows User Manager Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-139930 | 7.0 | 0.6% | Incorrect authorization in Visual Studio Code allows an unauthorized attacker to bypass a security feature locally. |
-| CVE-2026-145698 | 7.0 | 0.3% | Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-145701 | 7.0 | 0.3% | Double free in Windows Network Connectivity Assistant Service allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-145702 | 7.0 | 0.2% | Time-of-check time-of-use (toctou) race condition in Windows Storage allows an authorized attacker to elevate privileges locally. |
-| CVE-2026-145707 | 7.0 | 0.2% | Use after free in Windows Push Notifications allows an authorized attacker to elevate privileges locally. |
+| CVE-2026-148955 | 10.0 | 2.5% | A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The att |
+| CVE-2026-149307 | 10.0 | n/a | A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Se |
+| CVE-2026-149308 | 10.0 | n/a | A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads t |
+| CVE-2026-149309 | 10.0 | n/a | A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It i |
+| CVE-2026-148952 | 9.9 | 0.7% | A vulnerability was determined in D-Link DIR-685 1.01/2.02b02. The affected element is the function is_valid_DT_TIME of the file /usr/sbin/cm.cgi of the component CGI. This manipulation of the argumen |
+| CVE-2026-148486 | 9.8 | 0.7% | The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify sy |
+| CVE-2026-147791 | 9.8 | 2.0% | OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request t |
+| CVE-2026-147792 | 9.8 | 2.2% | OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploa |
+| CVE-2026-149132 | 9.8 | 2.5% | OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction b |
+| CVE-2026-130636 | 9.8 | 1.1% | The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.7.0 via the persistOneFile function. This is due to missing file-type validati |
+| CVE-2026-129842 | 9.8 | 0.4% | Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji Tanıtım ve Eğitim windesk.fm allows SQL Injection.
+
+This issue affects windesk.fm |
+| CVE-2026-94303 | 9.8 | 0.4% | The firmware update process checks a device-model identifier and an unkeyed MD5 checksum but does not verify a vendor signature. An unauthenticated  remote attacker who can deliver an image through th |
+| CVE-2026-135497 | 9.8 | n/a | Xiaomi Mi Router 3 (R3), Mi Router Pro (R3P), Mi Router HD (R3D), and Mi Router 3C (R3L) contain a path traversal vulnerability in the sysapihttpd nginx configuration that allows unauthenticated attac |
+| CVE-2026-149466 | 9.8 | n/a | Grav from 2.0.0 before 2.2.35 contains an authorization bypass vulnerability that allows page editors to overwrite or strip permissions from pages through front-end Flex pages forms. Attackers can res |
+| CVE-2026-149483 | 9.8 | n/a | Reposilite from 3.0.0 before 3.6.7 contains an authentication bypass vulnerability in LdapAuthenticator.authenticate that allows unauthenticated attackers to log in by supplying an empty password. Att |
+| CVE-2026-149667 | 9.8 | n/a | An Otter Wiki 2.2.0 before 2.27.0 contains an improper link resolution vulnerability in Wiki.upload_attachments that allows attackers with upload permission to write files into the repository's .git d |
+| CVE-2026-149437 | 9.6 | n/a | SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers ca |
+| CVE-2026-149438 | 9.6 | n/a | SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database view identifier rendered in view tabs. Attackers c |
+| CVE-2026-148954 | 9.1 | 0.5% | A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is the function check of the file /cgi-bin/upload.cgi of the component Firmware Upgrade Handler. Such manipulation lead |
+| CVE-2026-142540 | 9.1 | 1.1% | The WP Database Backup – Unlimited Database & Files Backup by Backup for WP plugin for WordPress is vulnerable to Arbitrary File Write leading to Remote Code Execution in all versions up to, and inclu |
+| CVE-2026-131840 | 9.1 | 0.7% | The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to authorization bypass in all v |
+| CVE-2026-149491 | 9.0 | n/a | OpenRemote core before 1.35.0 contains a stored cross-site scripting vulnerability that allows realm asset writers to inject markup by storing malicious direction or label values on located ThingAsset |
+| CVE-2026-148140 | 8.8 | 1.4% | The HiPKI Local Sign Server of HiCOS PKI Smart Card developed by Chunghwa Telecom has an OS Command Injection vulnerability. Unauthenticated remote attackers can lure victims into visiting a malicious |
+| CVE-2026-128822 | 8.8 | 2.2% | Improper neutralization of special elements used in an OS command ('OS command injection') vulnerability in Talentsoft Yazılım e-BAP allows OS Command Injection.
+
+This issue affects e-BAP: before 4912 |
+| CVE-2026-147801 | 8.8 | 1.3% | JumpServer from 3.0.0 before 5.1.0 contains a server-side template injection vulnerability in the Ansible automation inventory that allows authenticated users with database asset management permission |
+| CVE-2026-148869 | 8.8 | 1.0% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in usergroup_admin.php that lets restricted administrators modify higher-privileged non-superuser accounts. Attackers with the admin |
+| CVE-2026-148912 | 8.8 | 1.1% | OpenEMR before 8.6.0 contains an authorization bypass vulnerability in the patient portal GenericRouter that lets any authenticated staff user skip route-level ACL checks because bootstrap_pid is unse |
+| CVE-2026-148923 | 8.8 | 1.4% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in eight endpoints, including find_patient_popup.php, multi_patients_finder_ajax.php, document_helpers.php, rule_setting.php, addlis |
+| CVE-2026-148924 | 8.8 | 1.6% | OpenEMR before 8.6.0 contains an authorization bypass vulnerability in user_settings.php that allows authenticated backend users to override security-sensitive globals by using uppercase GLOBAL: setti |
+| CVE-2026-149027 | 8.8 | 0.7% | Cursor through 3.9.8 contains a user interface misrepresentation vulnerability in the mcp/install deeplink handler that allows attackers to conceal malicious commands by padding arguments with tab cha |
+| CVE-2026-149203 | 8.8 | 0.3% | Vendure 3.6.0 before 3.7.4 contains a missing authorization vulnerability in the rotateApiKey Admin API mutation that allows low-privileged administrators to escalate privileges. Administrators holdin |
+| CVE-2026-149204 | 8.8 | 0.4% | LaraPaper before 0.46.0 contains a server-side template injection vulnerability that allows authenticated users to execute PHP code by supplying Blade markup compiled via Blade::render(). Attackers ca |
+| CVE-2026-149205 | 8.8 | 0.5% | numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, and 0.17.0 before 0.17.1 contains a deserialization of untrusted data vulnerability in Pickle.decode that passes chunk bytes directly to pickle.loa |
+| CVE-2026-149363 | 8.8 | n/a | The Privileged Access Management System developed by Dimerco Data System has a Remote Code Execution vulnerability. When a user browses a malicious website, an unauthenticated remote attacker can expl |
+| CVE-2026-149364 | 8.8 | n/a | The Privileged Access Management System developed by Dimerco Data System has a Use of Hard-coded Cryptographic Key vulnerability. An authenticated remote attacker can exploit a specific API to obtain  |
+| CVE-2026-149409 | 8.8 | n/a | Dockhand through 1.0.58 contains an authentication bypass vulnerability that allows non-admin users with settings:edit to disable authentication globally via PUT /api/auth/settings. Attackers can set  |
+| CVE-2026-149410 | 8.8 | n/a | Dockhand through 1.0.58 contains a remote code execution vulnerability that allows users with stacks:view permission to inject reserved environment keys like PATH or LD_PRELOAD via the envVars map of  |
+| CVE-2026-149473 | 8.8 | n/a | Admidio before 5.0.19 contains an improper privilege management vulnerability allowing group leaders and contact editors to change an Administrator's email address via profile_new.php. Attackers can a |
+| CVE-2026-149508 | 8.8 | n/a | Astral uv 0.1.29 before 0.13.10 extracts ZIP members that use data descriptors to the end of their compressed data, ignoring smaller compressed sizes in the central directory, unlike Python's zipfile. |
+| CVE-2026-130895 | 8.8 | n/a | A vulnerability was reported in Lenovo Smartdeu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local netw |
+| CVE-2026-130897 | 8.8 | n/a | A vulnerability was reported in Lenovo Smartdeu PC application, distributed exclusively in the Chinese market, where insufficient authorization controls could allow an attacker on the local network to |
+| CVE-2026-130898 | 8.8 | n/a | A vulnerability was reported in Lenovo Smartedu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local netw |
+| CVE-2026-130900 | 8.8 | n/a | A vulnerability was reported in Lenovo Emulator Application, distributed exclusively in the Chinese market, where an insecure configuration could allow an unauthenticated attacker on the local network |
+| CVE-2026-149682 | 8.8 | n/a | LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model chat_template values with an unsandboxed jinja2 Environment. Attackers su |
+| CVE-2026-87049 | 8.7 | 0.6% | A flaw was found in operator-foundry. Untrusted external actors can exploit over-permissive GitHub access tokens and Google Cloud Platform (GCP) Workload Identity Federation credentials granted to a t |
+| CVE-2026-149139 | 8.7 | 0.6% | AlchemyCMS 8.4.0 before 8.4.8 contains a stored cross-site scripting vulnerability that allows Editor or Author users to inject markup through unescaped attachment and page names in admin select compo |
+| CVE-2026-147680 | 8.4 | 0.3% | LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the router's shared deployment list. Authenticated attackers can redirect other u |
+| CVE-2026-104685 | 8.4 | n/a | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in TÜBİTAK BİLGEM Yazılım Teknolojileri Araştırma Enstitüsü Pardus USB Formatter allows Path Traversal.
+
+Th |
+| CVE-2026-147846 | 8.3 | 0.6% | Wiredoor before 1.8.2 contains a mass assignment vulnerability that allows attackers holding any node personal access token to overwrite other nodes' services by supplying an id field to POST /api/cli |
+| CVE-2026-147811 | 8.3 | 1.2% | CERN File Transfer Service (FTS3) REST API (fts-rest-flask) before 3.14.5 contains an argument injection vulnerability that allows authenticated attackers to add arbitrary command-line options to the  |
+| CVE-2026-148897 | 8.3 | 1.0% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in the module ACL AclController ajaxAction that allows low-privileged users to modify module group ACLs without an admin check or CS |
+| CVE-2026-138620 | 8.2 | 0.3% | A flaw was found in grub2. Negative width or height values from an unsigned theme file can be stored in unsigned viewport dimensions. Integer wrap in viewport clamping can leave an oversized viewport, |
+| CVE-2026-147797 | 8.2 | 0.9% | context-mode before 2.0.0 contains a server-side request forgery vulnerability in the classifyIp guard used by the ctx_fetch_and_index tool that allows remote attackers to reach loopback services and  |
+| CVE-2026-149068 | 8.2 | 0.7% | Algernon before 1.19.0 contains a permission bypass vulnerability in domain mode that allows unauthenticated attackers to escape per-site document roots by sending a dot-prefixed Host header. Attacker |
+| CVE-2026-149399 | 8.2 | n/a | PictShare before 3.8.0 contains a use of less trusted source vulnerability in getUserIP() that trusts client-supplied CF-Connecting-IP, X-Forwarded-For, or Client-IP headers without verifying a truste |
+| CVE-2026-147652 | 8.1 | 1.0% | Froxlor 2.2.0 before 2.3.17 contains a PHP code injection vulnerability in its installer, which writes the MySQL password unvalidated into a fixed EOT nowdoc in lib/userdata.inc.php. Unauthenticated a |
+| CVE-2026-128112 | 8.1 | 1.1% | The Awesome Support – WordPress HelpDesk & Support Plugin plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 6.4.2 This is due to the plugin not properly  |
+| CVE-2026-123423 | 8.1 | 1.3% | OpenEMR before 8.6.0 contains an authentication bypass vulnerability that allows attackers with a user's password to skip TOTP or U2F verification in the OAuth2 authorization-code flow. Attackers can  |
+| CVE-2026-147499 | 8.1 | 1.1% | Wazuh Manager from 4.14.6 before 4.14.10 contains a path traversal vulnerability in delete_diff() that allows authenticated non-administrator API users to delete the /var/ossec/queue directory by regi |
+| CVE-2026-148854 | 8.1 | 0.7% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in the patient portal OnsiteDocument API that lets staff with only the patientportal/portal ACL access any patient's portal document |
+| CVE-2026-148860 | 8.1 | 0.9% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in messages/save.php that allows authenticated staff users to bypass patient squad restrictions. Attackers can invoke the sms_search |
+| CVE-2026-148873 | 8.1 | 0.9% | OpenEMR before 8.6.0 contains a stored cross-site scripting vulnerability in labdata.php, which renders procedure result codes into an unquoted HTML attribute where whitespace is not escaped. Authenti |
+| CVE-2026-148881 | 8.1 | 1.0% | OpenEMR before 8.6.0 contains an insecure direct object reference in portal/lib/doc_lib.php whose audit_delete branch deletes portal documents and marks portal activity rows deleted using user-supplie |
+| CVE-2026-148901 | 8.1 | 0.9% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Standard REST Document API that allows authenticated API clients to bypass patient squad restrictions. Attackers holding a be |
+| CVE-2026-148910 | 8.1 | 0.9% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in multiple Zend modules that allows any authenticated user to reach controllers lacking ACL checks by direct URL. Low-privilege att |
+| CVE-2026-148925 | 8.1 | 0.9% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in PortalPatientAccessGuard and portal document controllers that allows portal-enabled staff users to bypass patient squad restricti |
+| CVE-2026-148929 | 8.1 | 0.9% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in sl_eob_patient_note.php that allows authenticated accounting users to access restricted patient billing notes by supplying an arb |
+| CVE-2026-148933 | 8.1 | 0.5% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in create_portallogin.php that allows users with portal administration rights to create credentials for squad-restricted patients wi |
+| CVE-2026-148947 | 8.1 | 1.0% | C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to hijack administrator sessions because the w |
+| CVE-2026-148949 | 8.1 | 0.3% | C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 contains a cross-site request forgery vulnerability because its web management interface lacks anti-CSRF tokens on state-changing requests. |
+| CVE-2026-149030 | 8.1 | 1.2% | D-Link DSL-224 firmware 2.5.0 through 3.0.10 contains a stack-based buffer overflow in the /sbin/tr069 Connection Request Digest authentication handler on TCP port 8999. Unauthenticated attackers can  |
+| CVE-2026-149092 | 8.1 | 0.6% | DRYTRIX TimeTracker before 5.23.0 contains a password reset poisoning vulnerability that allows unauthenticated attackers to redirect reset links by injecting Host or X-Forwarded-Host headers. Attacke |
+| CVE-2026-149207 | 8.1 | 0.3% | @platformatic/mcp 1.1.0 before 2.5.3 contains an open redirect vulnerability in its OAuth routes that allows unauthenticated attackers to steal access tokens via an unvalidated redirect_uri parameter. |
+| CVE-2026-149212 | 8.1 | 0.3% | Taskview Community before 1.57.0 contains a permissive CORS vulnerability in api/src/middlewares/cors.ts that accepts the 'null' origin with credentials, allowing attackers to read refresh token respo |
+| CVE-2026-149213 | 8.1 | 0.8% | Webmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability in validate_external_user in miniserv-lib.pl that allows unauthenticated remote attackers to log in as other users.  |
+| CVE-2026-137276 | 8.1 | 0.6% | The WPCOM Member plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 1.8.3. This is due to `session_prefix()` deriving t |
+| CVE-2026-147758 | 8.1 | 0.6% | The FakerPress plugin for WordPress is vulnerable to Media File Deletion in all versions up to, and including, 0.11.0 via the `meta` parameter of the `fakerpress/v1/attachments/generate` REST API endp |
+| CVE-2026-105000 | 8.1 | 0.8% | The Mine CloudVod plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 2.6.5 via the `mcv_login` function. This is due to the SMS verification-code check b |
+| CVE-2026-121719 | 8.1 | 0.9% | The Shibboleth plugin for WordPress is vulnerable to Authentication Bypass via HTTP Header Spoofing in versions up to, and including, 2.5.4 The vulnerability exists because the `shibboleth_session_act |
+| CVE-2026-137800 | 8.1 | n/a | An unauthenticated remote attacker in a man-in-the-middle position is able to read and modify OPC UA PubSub communication between the affected devices. |
+| CVE-2026-142347 | 8.1 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the SMS management function that allows unauthenticated remote attackers to |
+| CVE-2026-149411 | 8.1 | n/a | WWBN AVideo from 29.1.0 before 29.10.0 contains an incomplete fix in the Meet plugin's uploadRecordedVideo.json.php endpoint, which starts an HTTP session and assigns the user selected by the uploaded |
+| CVE-2026-149428 | 8.1 | n/a | SiYuan before 3.9.0 fails to consistently identify JavaScript query embeds during clipboard sanitization, allowing attackers to persist executable content in documents. Attackers can lure users into p |
+| CVE-2026-149451 | 8.1 | n/a | NocoDB before 2026.10.0 does not verify that attachment paths or URLs supplied to data-import preview and import operations belong to the caller's base or workspace. An authenticated user with the bas |
+| CVE-2026-149676 | 8.1 | n/a | dnsmasq 2.93 contains a signal handler race condition that allows remote attackers to corrupt memory by interleaving PIPE_OP_KILLED messages with child-to-parent pipe data during DNSSEC TCP validation |
+| CVE-2026-149469 | 8.0 | n/a | Grav 2.0.0 before 2.2.35 names the temporary folder for pending form uploads after the visitor's raw PHP session id, and the Form plugin writes that path into saved form entries. A publisher with page |
+| CVE-2026-149078 | 7.8 | 0.4% | Atomica before 1.32.6 contains a code injection vulnerability in parse_function() in atomica/function_parser.py that allows attackers to escape the sandbox restricting parameter Function strings in fr |
+| CVE-2026-149552 | 7.8 | n/a | tmuxinator from 0.10.0 before 3.4.3 contains an OS command injection vulnerability in new_project_with_session in lib/tmuxinator/cli.rb that writes unescaped pane_current_path values into 'cd' command |
+| CVE-2026-149553 | 7.8 | n/a | tmuxinator from 0.10.0 before 3.4.3 contains a template injection vulnerability in new_project_with_session in lib/tmuxinator/cli.rb that writes captured session values without neutralizing ERB tags.  |
+| CVE-2026-149554 | 7.8 | n/a | Tmuxinator from 0.10.0 before 3.4.3 contains a command injection vulnerability in the tmuxinator new <project> <session> command that copies unsanitized tmux format sequences. Attackers controlling a  |
+| CVE-2026-149555 | 7.8 | n/a | tmuxinator from 0.10.0 before 3.4.3 contains a command injection vulnerability in the tmuxinator new command that copies captured tmux pane paths without rejecting control characters. Attackers contro |
+| CVE-2026-74246 | 7.7 | 0.6% | A flaw was found in Red Hat Quay's custom build trigger handler. This vulnerability allows a user with organization repository administrative privileges and the FEATURE_BUILD_SUPPORT enabled to read a |
+| CVE-2026-149463 | 7.7 | n/a | NocoDB before 2026.10.2 contains an information disclosure vulnerability that allows authenticated users to infer restricted column values by applying filter and sort parameters on nested link endpoin |
+| CVE-2026-123428 | 7.6 | 0.8% | OpenEMR 8.2.0 before 8.6.0 contains a stored cross-site scripting vulnerability in portal/messaging/js/messages.js that renders entity-decoded message bodies via innerHTML without escaping. Authentica |
+| CVE-2026-148888 | 7.6 | 0.8% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in library/ESign/Form/Controller.php that allows authenticated clinical users to bypass encounter sensitivity and patient squad chec |
+| CVE-2026-147657 | 7.5 | 0.2% | The DNSSEC verifier in the hickory-net crate of Hickory DNS before 0.26.4 accepts negative responses for queries in signed zones when every authority-section record validates as insecure, without chec |
+| CVE-2026-147661 | 7.5 | 0.6% | hickory-proto (Hickory DNS) before 0.26.4 pre-allocates the query vector during message decoding using the QDCOUNT value from the incoming message header as-is, without validating it against the actua |
+| CVE-2026-147671 | 7.5 | 0.5% | Kerberos.io Agent before 3.14.4 contains a missing authentication vulnerability in the /ws WebSocket endpoint that allows unauthenticated attackers to access the live camera stream. Attackers can send |
+| CVE-2026-147425 | 7.5 | 0.6% | Netty's MQTT codec trusts the attacker-declared Remaining Length of an inbound `SUBACK` or `UNSUBACK` packet. `MqttDecoder.decodeSubackPayload()` and `MqttDecoder.decodeUnsubAckPayload()` pass the val |
+| CVE-2026-136678 | 7.5 | 0.3% | A flaw was found in grub2's XFS filesystem driver. When parsing a single-extent XFS directory, grub2 uses an untrusted on-disk leaf_count to compute the end of directory entries without adequate bound |
+| CVE-2026-148718 | 7.5 | 1.2% | plist (npm) versions 5.0.1 through 5.1.1 contain a denial-of-service vulnerability in the binary property list parser where the offset table is validated for bounds but not for duplicate entries, allo |
+| CVE-2026-112196 | 7.5 | 0.8% | The Stork REST API endpoint GET /sse?stream=message is exposed with no authentication required.
+This issue affects Stork versions 0.1.0 through 2.6.0. |
+| CVE-2026-147495 | 7.5 | 1.4% | Wazuh API from 4.9.0 before 4.14.10 contains a denial of service vulnerability in WazuhAccessLoggerMiddleware that allows unauthenticated attackers to stop wazuh-apid because request bodies are buffer |
+| CVE-2026-147500 | 7.5 | 1.3% | Wazuh Manager from 4.2.0 before 4.14.10 contains a path traversal vulnerability in wazuh-analysisd doDiff() that allows remote unauthenticated attackers to write files outside the diff directory via c |
+| CVE-2026-148942 | 7.5 | 0.8% | pdfminer.six through 20260107 contains an infinite loop vulnerability in resolve1() and resolve_all() in pdfminer/pdftypes.py, which follow indirect references without cycle detection. Attackers can s |
+| CVE-2026-148946 | 7.5 | 0.9% | valkey-search 1.1.0 through 1.3.0 contains an algorithmic complexity vulnerability in Scanner::PopDouble() that copies remaining input before every strtod call, causing quadratic parsing time. Attacke |
+| CVE-2026-149074 | 7.5 | 1.0% | Shairport Sync before 5.8 built with AirPlay 2 support contains an uninitialized pointer free in handle_get_info() in rtsp.c, allowing unauthenticated attackers to crash the daemon. Attackers can send |
+| CVE-2026-149077 | 7.5 | 0.9% | NASA JPL ION-DTN before 4.2.1-a.1 contains a heap-based buffer overflow in the bputa CFDP receive adapter that copies bundle data without checking length. Remote unauthenticated DTN peers can deliver  |
+| CVE-2026-149087 | 7.5 | 1.1% | Trafilatura 0.8.2 before 2.4.0 contains an inefficient regular expression vulnerability in SitemapObject.extract_sitemap_langlinks() that allows remote unauthenticated attackers to cause denial of ser |
+| CVE-2026-149095 | 7.5 | 1.3% | YiShaAdmin through 3.1 contains an unauthenticated path traversal vulnerability in FileController.DeleteFile that allows remote attackers to delete arbitrary files by supplying '..' sequences in fileP |
+| CVE-2026-149105 | 7.5 | 0.9% | Lakasir before 1.2.0 contains a missing authentication vulnerability that allows unauthenticated attackers to download shop reports via the /member/*-report/generate routes in routes/tenant.php. Attac |
+| CVE-2026-149106 | 7.5 | 0.9% | SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated attackers to crash the server by submitting token IDs outside the model vocabulary. Attackers can send an in |
+| CVE-2026-0342 | 7.5 | 0.4% | An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially  |
+| CVE-2026-149140 | 7.5 | 1.1% | SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the server by supplying unvalidated multi_item_delimiter_indices when multi-item s |
+| CVE-2026-148951 | 7.5 | 1.0% | A vulnerability was found in D-Link DIR-830M and DWR-921 up to 20261118. Impacted is the function json_loads of the file /usr/sbin/anweb of the component JSON Request Parser. The manipulation results  |
+| CVE-2026-147812 | 7.5 | 0.8% | OpenJPEG through 2.5.4 contains an infinite loop vulnerability in the OpenJPIP server's receive_stream() function in src/lib/openjpip/sock_manager.c that allows remote attackers to cause a denial of s |
+| CVE-2026-149209 | 7.5 | 0.4% | KiwiFS 0.3.0 before 0.19.65 and 0.20.0 contains a missing authentication vulnerability because Server.setupRoutes applies authMiddleware only to the /api/kiwi route group, leaving /raw/*, /llms.txt an |
+| CVE-2026-149211 | 7.5 | 0.4% | chatery_whatsapp before 2.1.0 contains a missing authentication vulnerability in its Socket.IO server and WebSocket stats endpoint that lets unauthenticated attackers receive other sessions' WhatsApp  |
+| CVE-2026-149215 | 7.5 | 0.4% | ReportLab before 5.1.3 contains an excessive memory allocation vulnerability in the rl_safe_eval sandbox that leaves shift operators and integer multiplication unbounded. Attackers supplying expressio |
+| CVE-2026-149219 | 7.5 | 1.1% | D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a NULL pointer dereference vulnerability in the jjhttpd HNAP handler that allows unauthenticated attackers to crash the web server. Att |
+| CVE-2026-125316 | 7.5 | 0.7% | The Abandoned Cart Lite for WooCommerce plugin for WordPress is vulnerable to Authentication Bypass via Cart Recovery Link Replay in all versions up to, and including, 6.9.0. This is due to `wcal_emai |
+| CVE-2026-135623 | 7.5 | 0.3% | The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to Information Exposure in all versions up to, and including, 8.1.8 vi |
+| CVE-2026-100165 | 7.5 | 0.6% | The WPCargo Track & Trace plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including, 8.0.5 via the 'shipmentID' parameter due to missing validation on |
+| CVE-2026-110727 | 7.5 | 0.7% | The JAY Login & Register plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 2.6.10 This is due to an incomplete fix applied in response to CVE-2025-15100, |
+| CVE-2026-121718 | 7.5 | 0.7% | The Shibboleth plugin for WordPress is vulnerable to Authentication Bypass by Alternate Channel in all versions up to, and including, 2.5.4 The plugin's "Disable Local Authentication" enforcement is i |
+| CVE-2026-125057 | 7.5 | 1.4% | The Material Dashboard plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 1.4.13 via the '_avatar' parameter parameter. This makes it possible for unauthen |
+| CVE-2026-130009 | 7.5 | 1.5% | The QRcdr – Frontend Generator for Custom and Dynamic QR Codes plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 1.2.5 via the 'style[optionlogo]' paramet |
+| CVE-2026-149061 | 7.5 | 1.1% | The BuddyPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 14.5.2 via deserialization of untrusted input within the get_profile_field_unserialized_ |
+| CVE-2026-146709 | 7.5 | 0.6% | A flaw was found in librelp. An attacker on the network can bypass peer authentication to inject forged log entries or intercept sensitive log data. This issue occurs when Transport Layer Security (TL |
+| CVE-2026-117689 | 7.5 | n/a | The Autopay plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including, 5.1.1 via the 'OrderID' parameter due to missing validation on a user controlle |
+| CVE-2026-120041 | 7.5 | n/a | The Tiered Pricing Table for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 8.3.1 via the 'table_style' parameter parameter. This makes it |
+| CVE-2026-15347 | 7.5 | n/a | The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the 'eufdc' parameter in all versions up to and including 3.0.3 due to insufficient escaping on th |
+| CVE-2026-80468 | 7.5 | n/a | Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.
+
+This issue affects e-BAP: before 49555. |
+| CVE-2026-149414 | 7.5 | n/a | n8n before 2.49.2 and 3.x before 3.4.0 contains a sandbox escape vulnerability in workflow expression evaluation, where a flaw in how the bundled V8 engine internalizes certain strings lets a crafted  |
+| CVE-2026-149443 | 7.5 | n/a | NocoDB before 2026.10.2 contains a race condition in registerNewUserIfAllowed that allows unauthenticated attackers to obtain the super-admin role by signing up concurrently on an instance with no use |
+| CVE-2026-149452 | 7.5 | n/a | NocoDB before 2026.10.2 contains an information disclosure vulnerability in the public shared calendar endpoint that allows anonymous attackers to bypass column masks, row filters and row caps by inje |
+| CVE-2026-149459 | 7.5 | n/a | NocoDB before 2026.10.2 contains a race condition vulnerability in signup that allows unauthenticated attackers to create duplicate accounts by sending concurrent registration requests for one email.  |
+| CVE-2026-149460 | 7.5 | n/a | NocoDB before 2026.08.0 contains an information disclosure vulnerability that allows anonymous attackers to read hidden column values by abusing the public shared-view bulk read endpoint. Attackers ca |
+| CVE-2026-149461 | 7.5 | n/a | NocoDB before 2026.08.0 contains an information disclosure vulnerability that allows unauthenticated attackers to read hidden linked table columns by supplying arbitrary fields entries to the public s |
+| CVE-2026-149464 | 7.5 | n/a | Grav from 2.0.0 before 2.2.35 and the Grav Flex Objects plugin before 1.4.20 contain an authorization bypass in front-end Flex user-accounts forms: the create task does not reject existing objects, an |
+| CVE-2026-149465 | 7.5 | n/a | Grav from 2.0.0 before 2.2.35 and the Grav API plugin before 1.1.26 contain an information disclosure vulnerability that allows users with api.access and admin.users.read to read plain-text passwords  |
+| CVE-2026-149471 | 7.5 | n/a | Grav 2.0.0 before 2.2.35 contains a Twig sandbox bypass vulnerability that allows publishers to read restricted configuration by passing objects to allowlisted page metadata() and taxonomy() accessors |
+| CVE-2026-149480 | 7.5 | n/a | markdown-exec from 0.1.0 before 1.14.1 contains a code injection vulnerability in the code_block() helper that wraps output in a fixed backtick fence without checking content for longer backtick runs. |
+| CVE-2026-149497 | 7.5 | n/a | SvelteKit from 2.49.0 before 3.4.1 contains a memory exhaustion vulnerability that allows unauthenticated attackers to crash the server by submitting crafted remote form request bodies. Attackers can  |
+| CVE-2026-149498 | 7.5 | n/a | SvelteKit (@sveltejs/kit) from 2.47.3 before 3.4.1 contains a denial of service vulnerability that allows unauthenticated attackers to exhaust CPU by triggering repeated validation issue processing du |
+| CVE-2026-149499 | 7.5 | n/a | SvelteKit @sveltejs/kit from 3.0.0-next.11 before 3.4.1 contains a denial of service vulnerability that allows remote attackers to make the server read attacker-chosen files via error message text. At |
+| CVE-2026-149502 | 7.5 | n/a | @sveltejs/kit from 3.0.0-next.25 before 3.4.1 attempts to add a header to responses with immutable headers, such as those from fetch or Response.redirect, outside its error handling when the reroute h |
+| CVE-2026-149505 | 7.5 | n/a | SvelteKit @sveltejs/adapter-node from 6.0.0-next.12 before 6.0.6 contains a denial of service vulnerability that allows remote attackers to crash the server by triggering an invalid Location header. A |
+| CVE-2026-149506 | 7.5 | n/a | SvelteKit (@sveltejs/kit) from 2.42.0 before 3.4.1 contains a denial of service vulnerability that allows unauthenticated attackers to create unbounded array lengths in parsed form data. Attackers can |
+| CVE-2026-149681 | 7.5 | n/a | Transmission 3.00 and 4.0.0 before 4.1.5 contains an out-of-bounds read vulnerability in libtransmission block handling that fails to validate received piece indexes and offsets. Malicious BitTorrent  |
+| CVE-2026-149693 | 7.5 | n/a | SGLang through 1.0.0 contains an improper input validation vulnerability that allows unauthenticated attackers to crash the server by sending malformed input_embeds to POST /generate. Attackers can su |
+| CVE-2026-149415 | 7.4 | n/a | n8n before 2.49.0 and 3.x before 3.3.0 contains an improper authorization vulnerability in the Chroma Vector Store node, which accepts a Chroma Cloud credential with an empty API key and then falls ba |
+| CVE-2026-147537 | 7.3 | 0.4% | A security flaw has been discovered in AnQiCMS up to 3.8.4. This issue affects some unknown processing of the file /search. Performing a manipulation of the argument q results in sql injection. It is  |
+| CVE-2026-147543 | 7.3 | 0.5% | A flaw has been found in drylikov SupaNext CMS up to 74170af31eee24700232de9bc67ca5b6a398abb5. This affects an unknown function of the component Supabase Data Access Handler. This manipulation causes  |
+| CVE-2026-148938 | 7.3 | 0.7% | A security flaw has been discovered in SourceCodester Online Job Portal 1.0. Affected is an unknown function of the file Admin/EditUser.php. The manipulation of the argument UserId results in missing  |
+| CVE-2026-149201 | 7.2 | 0.3% | nopCommerce before 5.00.2 contains an incorrect authorization vulnerability in the CustomerController Edit and RemoveBindMFA actions that allows staff users to modify administrator accounts. Attackers |
+| CVE-2026-87934 | 7.2 | 0.4% | The WP Ghost (Hide My WP Ghost) – Security & Firewall plugin for WordPress is vulnerable to Server-Side Request Forgery in all versions via the getRequest. This makes it possible for unauthenticated a |
+| CVE-2026-142340 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the Portal configuration function that allows authenticated attackers with  |
+| CVE-2026-142341 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the account unlock function that allows authenticated attackers with config |
+| CVE-2026-142342 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the DHCP pool configuration function that allows authenticated attackers wi |
+| CVE-2026-142343 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the Inex configuration import function that allows authenticated attackers  |
+| CVE-2026-142344 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the DLS configuration function that allows authenticated attackers with con |
+| CVE-2026-142345 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the cellular dial-up function that allows authenticated attackers with conf |
+| CVE-2026-142346 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the OpenVPN configuration function that allows authenticated attackers with |
+| CVE-2026-142348 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the DHCP domain configuration function that allows authenticated attackers  |
+| CVE-2026-142349 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the IPsec identity configuration function that allows authenticated attacke |
+| CVE-2026-142350 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the modem driver upload function that allows authenticated attackers with c |
+| CVE-2026-142351 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the serial number handling function that allows authenticated attackers wit |
+| CVE-2026-142352 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the WDS configuration function that allows authenticated attackers with con |
+| CVE-2026-142353 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the configuration backup import function that allows authenticated attacker |
+| CVE-2026-142354 | 7.2 | n/a | InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the DDNS configuration function that allows authenticated attackers with co |
+| CVE-2026-142356 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the Captive Portal deletion function that allows authenticated attackers to execute arbitrary commands as root.  |
+| CVE-2026-142357 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the DDNS configuration function that allows authenticated attackers to execute arbitrary commands as root. Attac |
+| CVE-2026-142358 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the L2TP VPN function that allows authenticated attackers to execute arbitrary programs as root. Attackers can e |
+| CVE-2026-142359 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the PPPoE dial-up function that allows authenticated attackers to execute arbitrary programs as root. Attackers  |
+| CVE-2026-142360 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the packet capture function that allows authenticated attackers to execute arbitrary commands as root. Attackers |
+| CVE-2026-142361 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the link quality monitoring function that allows authenticated attackers to execute arbitrary commands as root.  |
+| CVE-2026-142362 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the Captive Portal logo configuration function that allows authenticated attackers to execute arbitrary commands |
+| CVE-2026-142363 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the VRRP configuration function that allows authenticated attackers to execute arbitrary commands as root. Attac |
+| CVE-2026-142364 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the VXLAN configuration function that allows authenticated attackers to execute arbitrary commands as root. Atta |
+| CVE-2026-142365 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the static routing function that allows authenticated attackers to execute arbitrary commands as root. Attackers |
+| CVE-2026-142366 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the IPsec peer configuration function that allows authenticated attackers to execute arbitrary commands as root. |
+| CVE-2026-142367 | 7.2 | n/a | InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the QoS configuration function that allows authenticated attackers to execute arbitrary commands as root. Attack |
+| CVE-2026-149456 | 7.2 | n/a | NocoDB from 2026.05.1 before 2026.10.2 contains a path traversal vulnerability in validateSqliteFilename.ts that allows users able to create data sources to attach the internal metadata database by us |
+| CVE-2026-149664 | 7.2 | n/a | Akaunting through 3.3.2 contains an authorization bypass vulnerability in app/Http/Controllers/Auth/Users.php that allows authenticated users to manage users outside their company by supplying arbitra |
+| CVE-2026-148905 | 7.1 | 0.7% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Prior Authorization Manager public/index.php that lets authenticated users bypass patient squad restrictions. Attackers with  |
+| CVE-2026-148907 | 7.1 | 0.7% | OpenEMR before 8.6.0 contains IDOR and missing authorization flaws in the Comlink Telehealth module, whose TeleconferenceRoomController trusts a user-supplied eid and whose moduleConfig.php lacks an A |
+| CVE-2026-148909 | 7.1 | 0.7% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in library/ajax/upload.php that allows authenticated staff users to access other patients' DICOM viewer state by supplying a global  |
+| CVE-2026-148921 | 7.1 | 0.7% | OpenEMR before 8.6.0 contains a missing authorization vulnerability in fee_sheet/new.php that allows authenticated users to save billing lines without patient squad checks. Attackers with fee-sheet wr |
+| CVE-2026-149069 | 7.1 | 0.7% | Openship through 3.0 contains a missing authorization vulnerability in the Keystone User list that allows any signed-in user to delete other user accounts via the deleteUser and deleteUsers GraphQL mu |
+| CVE-2026-149210 | 7.1 | 0.2% | Corteza before 2026.9.0 contains a missing authorization vulnerability in the Compose attachment Read and Delete handlers that allows any authenticated user to access attachments in unauthorized names |
+| CVE-2026-149398 | 7.1 | n/a | MikoPBX Core before 2026.6.99 contains an absolute path traversal vulnerability in the DELETE /pbxcore/api/v3/files/{id} endpoint that allows authenticated users to delete arbitrary audio files. Attac |
+| CVE-2026-149404 | 7.1 | n/a | Group-Office before 6.8.181, 25.0.116, and 26.0.58 contains an arbitrary file write vulnerability in MessageController::actionSaveToFile that lets authenticated users overwrite files within file_stora |
+| CVE-2026-149467 | 7.1 | n/a | Grav 2.x before 2.2.35, with the API plugin before 1.1.26, contains a path traversal vulnerability because an unvalidated page language from frontmatter is used to build the file name when a page's te |
+| CVE-2026-149492 | 7.1 | n/a | Budibase before 4.0.0 contains an incorrect authorization vulnerability that allows workspace-scoped creators to modify tenant-wide environment variables via the env variables endpoint. Attackers can  |
+| CVE-2026-130896 | 7.1 | n/a | A vulnerability was reported in Lenovo Smartdeu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local netw |
+| CVE-2026-120652 | 7.0 | n/a | An authentication bypass vulnerability was discovered in Lenovo Vantage, Lenovo Commercial Vantage, and Lenovo Baiying that could allow a local authenticated user to execute code with elevated privile |
+| CVE-2026-148855 | 6.5 | 0.9% | OpenEMR before 8.6.0 contains path traversal vulnerabilities in QrdaReportController::downloadQrdaIAsZip and the Dorn module's ReceiveHl7Results::receiveSingleResults, which concatenate the report_mea |
+| CVE-2026-148856 | 5.9 | 0.6% | OpenEMR before 8.6.0 contains an authorization bypass vulnerability in record_disclosure.php and disclosure_full.php that allows staff with disclosure-write permission to bypass sports-squad restricti |
 
 ## GitHub Security Advisories — new since yesterday
 | GHSA | CVE | Severity | Summary |
 |---|---|---|---|
-| GHSA-vwcw-r26r-22cc |  | high | Delegated django CMS administrators can take over superuser accounts |
-| GHSA-8rrx-5c4m-whxc |  | medium | django-cms missing authorization exposes non-PageContent plugin content |
-| GHSA-cx9c-3cc5-gg94 |  | medium | django-cms privilege escalation via global page permissions |
-| GHSA-g52p-phr3-hvx9 |  | medium | Django-cms page-add authorization bypass |
-| GHSA-79vf-xh44-8cpm |  | high | django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup |
-| GHSA-h8g9-q836-qprc | CVE-2026-147376 | low | A vulnerability has been found in dmellok tesserae up to 0.513.0. This affects the function... |
-| GHSA-wrc8-c6cp-79mq | CVE-2026-147377 | low | A vulnerability was found in dmellok tesserae up to 0.512.0. This vulnerability affects the... |
-| GHSA-6wm3-wxxq-v744 | CVE-2026-147375 | low | A flaw has been found in oblien OpenShip up to 0.9.12. Affected by this issue is the function... |
-| GHSA-7879-97c9-p3qx | CVE-2026-147378 | medium | A vulnerability was determined in PHPGurukul Online Library Management System 1.0. This issue... |
-| GHSA-rhjf-8fv9-8x68 | CVE-2026-146838 | high | MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or... |
-| GHSA-7594-c249-6hf2 | CVE-2026-71359 | medium | Adobe Experience Manager Forms JEE is affected by a stored Cross-Site Scripting (XSS)... |
-| GHSA-w26g-cr27-8v54 | CVE-2026-48400 | medium | Adobe Experience Manager Forms JEE is affected by an Information Exposure vulnerability that... |
-| GHSA-f575-592v-325f | CVE-2026-140214 | medium | Acrobat Reader is affected by a Heap-based Buffer Overflow vulnerability that could lead to... |
-| GHSA-rqx2-v35v-62p5 | CVE-2026-140215 | high | Acrobat Reader is affected by an Uncontrolled Search Path Element vulnerability that could result... |
-| GHSA-jrmm-q6mr-wggg | CVE-2026-140212 | medium | Acrobat Reader is affected by a NULL Pointer Dereference vulnerability that could result in an... |
-| GHSA-ch6w-f5pq-4fgm | CVE-2026-140210 | high | Acrobat Reader is affected by an Incorrect Authorization vulnerability that could result in... |
-| GHSA-3f9q-wgvg-fgw6 | CVE-2026-140213 | medium | Acrobat Reader is affected by an out-of-bounds read vulnerability that could result in an... |
-| GHSA-ggpm-xxcp-v48m | CVE-2026-140188 | medium | Acrobat Reader is affected by a Use After Free vulnerability that could lead to disclosure of... |
-| GHSA-5qr9-pw6c-w23r | CVE-2026-140203 | high | Acrobat Reader is affected by a Stack-based Buffer Overflow vulnerability that could result in... |
-| GHSA-8cvf-qjc4-93ch | CVE-2026-140208 | high | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary... |
-| GHSA-cqc8-pf55-2p73 | CVE-2026-140209 | high | Acrobat Reader is affected by an Improperly Controlled Modification of Object Prototype... |
-| GHSA-9qg9-g6v4-6665 | CVE-2026-140195 | high | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary... |
-| GHSA-6ppm-9p83-3c67 | CVE-2026-140206 | medium | Acrobat Reader is affected by an Improper Verification of Cryptographic Signature vulnerability... |
-| GHSA-ffcg-43pg-rm8f | CVE-2026-140200 | high | Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary... |
-| GHSA-mgr3-wq6j-mf3m | CVE-2026-140192 | medium | Acrobat Reader is affected by a Use After Free vulnerability that could lead to disclosure of... |
+| GHSA-p7h8-8q22-ggx2 | CVE-2026-149555 | high | tmuxinator from 0.10.0 before 3.4.3 contains a command injection vulnerability in the tmuxinator... |
+| GHSA-8m7g-6vr4-xpwh | CVE-2026-149553 | high | tmuxinator from 0.10.0 before 3.4.3 contains a template injection vulnerability in... |
+| GHSA-w8gq-rvvv-77qh | CVE-2026-149554 | high | Tmuxinator from 0.10.0 before 3.4.3 contains a command injection vulnerability in the tmuxinator... |
+| GHSA-3rmp-8v7c-wjq8 | CVE-2026-149552 | high | tmuxinator from 0.10.0 before 3.4.3 contains an OS command injection vulnerability in... |
+| GHSA-8mx7-pvg9-3m5x | CVE-2026-149526 | unknown | Exposure of sensitive information in the variable management component in Devolutions PowerShell... |
+| GHSA-p37v-x6x7-gh76 | CVE-2026-149527 | unknown | Improper authorization in the script job file upload component in Devolutions PowerShell... |
+| GHSA-f3j6-5939-x46p | CVE-2026-149525 | unknown | Improper access control in the workflow job output component in Devolutions PowerShell Universal... |
+| GHSA-6p67-67hw-rmr3 | CVE-2026-149509 | medium | Unifiedtransform through 2.0 contains a missing authorization vulnerability in MarkController... |
+| GHSA-gj6x-pvvh-m4wx | CVE-2026-149523 | unknown | Improper authorization in the published folder management component in Devolutions PowerShell... |
+| GHSA-c7rj-jx46-8xgp | CVE-2026-149524 | unknown | Improper access control in the workflow job output component in Devolutions PowerShell Universal... |
+| GHSA-ch96-f2c3-vg2c | CVE-2026-149510 | medium | Multica 0.4.10 through 0.14.3 contains a server-side request forgery vulnerability that allows... |
+| GHSA-mvvh-mxxm-hqq5 | CVE-2026-149506 | high | SvelteKit (@sveltejs/kit) from 2.42.0 before 3.4.1 contains a denial of service vulnerability... |
+| GHSA-c5mc-243f-8x4q | CVE-2026-149508 | high | Astral uv 0.1.29 before 0.13.10 extracts ZIP members that use data descriptors to the end of... |
+| GHSA-737q-9p2c-wcfc | CVE-2026-149507 | medium | League CommonMark before 2.10.9 contains a regular expression denial of service vulnerability... |
+| GHSA-hf5f-prqg-q8wf | CVE-2026-149504 | high | SvelteKit before 3.4.1 contains a regular expression denial of service vulnerability in route... |
+| GHSA-r92m-47hg-2wqf | CVE-2026-149505 | high | SvelteKit @sveltejs/adapter-node from 6.0.0-next.12 before 6.0.6 contains a denial of service... |
+| GHSA-39f9-c36f-4c9r | CVE-2026-149501 | medium | SvelteKit from 2.61.0 before 3.4.1 contains an iterator collision flaw where private query.live... |
+| GHSA-gpr3-fjmg-ff5f | CVE-2026-149500 | low | SvelteKit (@sveltejs/kit) before 3.4.1 contains a cross-site request forgery vulnerability that... |
+| GHSA-6mwq-p76v-p7h8 | CVE-2026-149503 | medium | SvelteKit before 3.4.1 omits the Vary: Accept header on error responses and when apps set their... |
+| GHSA-2r34-qj8c-xrm8 | CVE-2026-149502 | high | @sveltejs/kit from 3.0.0-next.25 before 3.4.1 attempts to add a header to responses with... |
+| GHSA-qqxx-9p9c-4pw2 | CVE-2026-149498 | high | SvelteKit (@sveltejs/kit) from 2.47.3 before 3.4.1 contains a denial of service vulnerability... |
+| GHSA-9f4r-7v5v-r3f5 | CVE-2026-149499 | high | SvelteKit @sveltejs/kit from 3.0.0-next.11 before 3.4.1 contains a denial of service... |
+| GHSA-6g6h-xh7q-jpq5 | CVE-2026-149497 | high | SvelteKit from 2.49.0 before 3.4.1 contains a memory exhaustion vulnerability that allows... |
+| GHSA-gcjx-3x8v-3qf5 | CVE-2026-149496 | medium | actix-http from 3.3.0 before 3.22.1 contains a denial of service vulnerability that allows... |
+| GHSA-h6pw-cx4v-957x | CVE-2026-149493 | high | Axios 0.17.0 before 0.35.0 and 1.0.0 before 1.21.0 does not enforce proxy: false in its Node HTTP... |
 
 ## Ransomware — new leak-site victim postings (ransomware.live)
 | Victim | Group | Country | Date |
 |---|---|---|---|
-| Eugen-Reintjes-Schule | Booba Project | DE | 2026-12-09T11:50:40.413157+00:00 |
-| Ecclesiastical Province of Miami | Booba Project | US | 2026-12-09T11:51:01.312050+00:00 |
-| Group | Booba Project | DE | 2026-12-09T11:51:22.646581+00:00 |
-| ASTRIDE | rhysida |  | 2026-12-09T10:41:28.169122+00:00 |
-| Zonin | qilin | IT | 2026-12-09T11:46:57.596892+00:00 |
-| AVI-SPL, Inc. | aurora | US | 2026-12-09T11:31:12.020509+00:00 |
-| Murray Construction | aurora |  | 2026-12-09T08:58:52.214374+00:00 |
-| Radiologie et Imagerie médicale de la Capitale | incransom | CA | 2026-12-09T02:42:05.091418+00:00 |
-| BLS Enterprises | play | US | 2026-12-08T21:42:01.873356+00:00 |
-| Sck Contractors | play | GB | 2026-12-08T21:41:27.919562+00:00 |
-| AAMIL Group | play |  | 2026-12-08T21:40:52.514399+00:00 |
-| Tolmar Pharmaceuticals | Vortex | US | 2026-12-08T19:59:15.460023+00:00 |
-| K... C... | SilentRansomGroup |  | 2026-12-08T19:58:26.187208+00:00 |
-| Y... C... | SilentRansomGroup |  | 2026-12-08T19:57:10.247928+00:00 |
-| allenandallen.com | BrainCipher | US | 2026-12-08T19:51:45.805692+00:00 |
-| wcb.ns.ca | BrainCipher | CA | 2026-12-08T19:51:08.267989+00:00 |
-| Arcomurray | Vortex |  | 2026-12-08T19:01:55.589800+00:00 |
-| Freudenberg Medical | Vortex | DE | 2026-12-08T19:01:19.328771+00:00 |
-| grandviewkids.ca | BrainCipher | CA | 2026-12-08T18:55:29.229219+00:00 |
-| cgmh.on.ca | BrainCipher | CA | 2026-12-08T18:54:50.728353+00:00 |
+| Port of Greater Baton Rouge | akira | US | 2026-12-10T12:29:14.120785+00:00 |
+| networking-baden.ch | ven0m | CH | 2026-12-10T11:50:36.749960+00:00 |
+| Baldegg | ven0m | CH | 2026-12-10T11:50:15.824397+00:00 |
+| Bio-Senf | ven0m | CH | 2026-12-10T11:49:55.571135+00:00 |
+| wuk.ch | ven0m | CH | 2026-12-10T11:49:35.327484+00:00 |
+| sk-aesthetics.ch | ven0m | CH | 2026-12-10T11:49:16.192977+00:00 |
+| Jaybee | ven0m | CH | 2026-12-10T11:48:55.842136+00:00 |
+| Asivbsa | ven0m | CH | 2026-12-10T11:48:35.538632+00:00 |
+| Sportagon Gmbh | ven0m | CH | 2026-12-10T11:48:15.301149+00:00 |
+| Intmed | rhysida |  | 2026-12-10T11:12:28.058543+00:00 |
+| Company #380 | N0n | IE | 2026-12-10T09:57:44.136865+00:00 |
+| Company #379 | N0n | CA | 2026-12-10T09:57:09.603350+00:00 |
+| Company #378 | N0n | US | 2026-12-10T09:56:34.448512+00:00 |
+| Company #377 | N0n | CA | 2026-12-10T09:55:58.507367+00:00 |
+| Company #376 | N0n | US | 2026-12-10T09:55:22.470344+00:00 |
+| Company #375 | N0n | US | 2026-12-10T09:54:42.757774+00:00 |
+| Company #374 | N0n | US | 2026-12-10T09:54:07.653909+00:00 |
+| Company #373 | N0n | US | 2026-12-10T09:53:30.946198+00:00 |
+| Company #372 | N0n | US | 2026-12-10T09:52:55.127378+00:00 |
+| Company #371 | N0n | US | 2026-12-10T09:01:41.595529+00:00 |
 
 ## IOCs
 ### ThreatFox (recent, abuse.ch)
@@ -385,72 +306,72 @@ _No data returned this run._
 ### IPsum (IPs flagged by 5+ independent blocklists)
 | IP | Lists flagging it |
 |---|---|
+| 193.47.62.149 | 11 |
 | 193.47.62.152 | 10 |
-| 2.57.122.165 | 9 |
-| 45.194.92.46 | 9 |
-| 66.132.172.220 | 9 |
-| 103.48.192.48 | 9 |
+| 50.84.211.204 | 9 |
 | 167.71.8.90 | 9 |
+| 167.94.146.58 | 9 |
 | 193.47.62.148 | 9 |
-| 193.47.62.149 | 9 |
 | 193.47.62.153 | 9 |
-| 206.42.56.228 | 9 |
-| 2.57.122.164 | 8 |
-| 31.131.30.2 | 8 |
+| 2.57.121.112 | 8 |
+| 5.89.75.194 | 8 |
 | 34.142.110.144 | 8 |
 | 35.237.94.18 | 8 |
 | 36.64.131.68 | 8 |
-| 42.1.65.123 | 8 |
+| 40.117.97.0 | 8 |
+| 45.121.25.115 | 8 |
+| 45.194.92.46 | 8 |
 | 45.232.73.84 | 8 |
-| 50.6.193.84 | 8 |
-| 50.6.206.232 | 8 |
-| 50.84.211.204 | 8 |
+| 49.0.87.123 | 8 |
+| 50.6.206.120 | 8 |
+| 50.6.206.236 | 8 |
+| 51.254.103.32 | 8 |
 
 ### OpenPhish (live phishing URLs)
-- https://www.roblox.com.pt/communities/704052000468/Adopt_meFAMILY
-- http://abc-13.zitalaisha6y7709ing9.workers.dev/
-- http://sign-verify-bbc5b7d7f152112a.ahrahman.workers.dev/
-- https://facebook-trk.blogspot.com/
-- https://facebook-benjamin.blogspot.com/
-- https://facebooklogin99999.blogspot.com/
-- https://iz7lz-mi3-2an3-nfcbq-12-10-2026-aa.pages.dev/
-- http://ifps62-20vaerx9m-arcadawebapps2.vercel.app/
-- http://whatssep-grp-vip.vercel.app/
-- http://approximation-parity-28ae.s3421.workers.dev/
-- https://chat-whatsapp-phi.vercel.app/
-- http://staticfile-f2413.wasmer.app/
-- http://icicicobrand.anchoredgetechno.com/
-- https://www.pay-swisspost.com/
-- https://bx1413.craftum.io/
-- https://mydpd.tcpea.help/track-ch
-- https://site-sq34arzh8.godaddysites.com/
-- https://updatearubaspidopt2.beer/
-- http://142cee2.xelasiz.at/referal/zipo1hs.php
-- https://bitmrrtlogivr.gitbook.io/us
+- https://tghbvdfs.eu.cc/
+- https://notflix-azure.vercel.app/
+- http://www.notflix-azure.vercel.app/
+- https://meta-business-center-appeal-1410.vercel.app/
+- http://a2fg4-10.sarinajefferyunc408s3s3.workers.dev/
+- http://myjunoupdatemail.weeblysite.com/
+- https://pinjem.topup-diamonds.com/
+- https://id3117.business-hub-agency.com/
+- https://suretyy.amplify.app/
+- https://admin6.business-partner-page.com/
+- https://weetran-sfer-0456ec.netlify.app/
+- https://instagram-login-account.vercel.app/
+- http://vaskmarn-biz-plendvost-flurqar.pages.dev/
+- https://leyyaeom2b-1712cb4013.vercel.app/
+- http://www.instagram-login-account.vercel.app/
+- http://www.messenger-clone-rho.vercel.app/
+- https://lucky-sfogliatella-8dd0d5.netlify.app/
+- https://crkappraisals.amplify.app/
+- http://www.messenger-clone-pi.vercel.app/
+- http://messenger-clone-rho.vercel.app/
 
 ### PhishStats (recent phishing/malicious URLs, scored)
 | Score | URL |
 |---|---|
-| 5.3 | https://www.brt-nru.eu.cc/it/ |
-| 6.9 | https://ee-leeconic.cfd/review/covKGRqF |
-| 4.2 | https://membershiplive.justns.ru/fer/amens/ |
-| 6.1 | https://www.brt-nrx.eu.cc/it/ |
-| 7.6 | https://prime-facture-traitement.com/blog/ |
-| 5.8 | https://www.brt-nra.eu.cc/it/ |
-| 5 | https://www.brt-nrs.eu.cc/it/ |
-| 8 | https://allegro-lokalnie.g02.click/ |
-| 7.3 | https://du.gyneksudh.com/584syhed |
-| 8.3 | http://allegro.firekingdom.cfd/ |
-| 4.1 | https://www.brt-nrt.eu.cc/it/ |
-| 6 | https://www.brt-nrz.eu.cc/it/ |
-| 5.8 | https://www.brt-nrr.eu.cc/it/ |
-| 5.6 | https://www.brt-nro.eu.cc/it/ |
-| 6.8 | http://allegrolokalnie.dspirit.cfd/p6am8y84 |
-| 7 | https://engagerockets.com/main.html |
-| 3.8 | https://themedro.com/arze/amens/details.php |
-| 7.5 | https://eroasvn.bond/home.html/?__eat=92db0ed45d335cd0#/index |
-| 6.8 | http://allegro-lokalnie.g02.click/ |
-| 6 | https://76543n.com |
+| 7.2 | https://bienvenidos-internacional.site/ |
+| 8 | https://ptttwrdzz.click/h/oferta/g1fe8sya0#jar7 |
+| 7.8 | https://myjunoupdatemail.weeblysite.com/ |
+| 7.2 | https://allegrolokalnie.pl-qq.top/nikon-coolpix-p900-z-oryginalnym/1uacry94lvzo |
+| 9.6 | https://allegrolokalnie.8245x129n9.top/logowanie?next=%2Fwiadomosci%2Fadc4d1d3c37705de09526486d07983b3 |
+| 8.2 | https://b-0auth.com/cgi-sys/suspendedpage.cgi |
+| 7.6 | https://ggweb-108938.weeblysite.com/ |
+| 6.1 | https://www.brt-exz.eu.cc/it/ |
+| 8.2 | https://mesaccesstreaming.com/captcha |
+| 7.8 | https://s4jwrd.sbs/o/ob8hd/oferta/7360070985109760#product |
+| 8.8 | https://allegrolokalnie.8245x129n9.top/wiadomosci/9f37eb92637907d3ad0b27a390c10784 |
+| 7 | https://bolpremiopago.lat/ |
+| 8.2 | https://mesaccesstreaming.com/ |
+| 7.3 | https://dpd.top.us.cc/it/ |
+| 9.6 | https://allegrolokalnie.8245x129n9.top/logowanie?next=%2Fwiadomosci%2Fe07ecf978d91a1a6fece86db3ea44349 |
+| 3 | https://lentesinternacional.dreamhosters.com/ |
+| 9.6 | https://allegrolokalnie.8245x129n9.top/logowanie?next=%2Fwiadomosci%2F06139943bb9e5777983e56af2bb4cc2c |
+| 7.5 | https://requisito.webexclusive-plataformadigital.click/ |
+| 7.7 | https://allegrolokalnie.posttoffer.lat/ |
+| 9.6 | https://allegrolokalnie.8245x129n9.top/logowanie?next=%2Fwiadomosci%2F9a558cfabdbc15e99fb74efb23df5395 |
 
 ### SSL Blacklist (abuse.ch — certs tied to malware/botnet C2)
 | SHA1 | Info |
@@ -502,167 +423,167 @@ _No data returned this run._
 - 1.1.220.166
 - 1.10.227.225
 - 1.116.125.33
-- 1.12.207.124
+- 1.12.252.163
 - 1.12.55.80
-- 1.13.156.111
-- 1.13.9.242
 - 1.14.174.234
-- 1.14.48.102
+- 1.14.43.237
 - 1.14.60.125
 - 1.141.32.230
 - 1.15.111.11
 - 1.15.179.115
 - 1.15.231.179
+- 1.161.128.218
+- 1.162.241.239
+- 1.179.232.194
 - 1.179.247.18
+- 1.187.165.20
 - 1.2.185.158
+- 1.20.156.42
 - 1.209.148.143
-- 1.212.225.99
-- 1.214.214.114
-- 1.214.43.138
 
 ### CINS Army (poorly-rated IPs)
-- 1.14.3.170
 - 1.14.97.198
-- 1.145.6.181
-- 1.157.8.248
+- 1.157.30.117
 - 1.160.195.76
-- 1.189.41.213
-- 1.192.129.106
+- 1.189.170.70
 - 1.192.216.192
+- 1.193.63.148
 - 1.193.63.196
 - 1.193.63.233
+- 1.193.63.41
 - 1.20.104.18
 - 1.20.93.148
 - 1.205.48.23
-- 1.214.29.155
+- 1.225.194.172
+- 1.24.16.102
+- 1.24.16.108
+- 1.24.16.11
 - 1.24.16.110
-- 1.24.16.111
+- 1.24.16.112
+- 1.24.16.113
 - 1.24.16.116
-- 1.24.16.130
-- 1.24.16.136
-- 1.24.16.14
 
 ## News (last ~36h, across outlets)
 ### The Hacker News
+- [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
+- [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
+- [The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)
+- [Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
+- [Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html)
+- [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
+- [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
+- [Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html)
+- [Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)
+- [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
+- [New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
 - [Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)
 - [The Top 5 Predictions for AI Penetration Testing in 2027](https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html)
 - [Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
 - [Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
-- [IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html)
-- [Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html)
-- [Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them](https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html)
-- [Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html)
-- [Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography](https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html)
-- [531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories](https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html)
-- [Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack](https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html)
-- [Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident](https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html)
-- [5 AI Attacks of 2026: What to Test on Your Website Now](https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html)
-- [Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw](https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html)
-- [Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec](https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html)
 
 ### BleepingComputer
+- [Threat hunting with Wazuh: Finding threats that evade detection](https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/)
+- [Fortinet warns of critical FortiManager flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/)
+- [Nestlé confirms cyberattack impacting customer, partner data](https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/)
+- [ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix](https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/)
+- [Microsoft fixes printing issues triggered by security updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/)
+- [Cisco warns of new Secure Email Gateway zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/)
+- [Microsoft confirms Bluetooth issues after December Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/)
+- [Texas, Maryland confirm cyber incidents as unemployment sites go dark](https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/)
+- [Critical NemesIIS Microsoft flaw now widely exploited in attacks](https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/)
+- [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)
+- [Bare metal host Latitude.sh breach led to customer server hacks](https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/)
+- [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)
 - [Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
 - [What Social Engineering Attacks in 2026 Taught Us About Identity Security](https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/)
 - [Microsoft resolves SQL Server issues caused by Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/)
-- [Emperador ransomware uses new SystemKiller tool to disable security](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/)
-- [Ivanti warns of max-severity ITSM remote code execution flaw](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/)
-- [Microsoft fixes boot issues caused by recent Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/)
-- [NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks](https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/)
-- [SAP patches max severity flaws in Commerce Cloud, API Gateway](https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/)
-- [Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness](https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/)
-- [AI-assisted hackers stole auth secrets in Apereo CAS attacks](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/)
-- [AGCO cyberattack disrupts manufacturing, delays customer orders](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/)
-- [ExtendThemes supply chain attack creates rogue WordPress admins](https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/)
-- [Microsoft releases Windows 10 KB5134642 extended security update](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/)
-- [Texas Workforce Commission down for days amid account hijack reports](https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/)
-- [Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/)
 
 ### Krebs on Security
-- [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+_No new items / feed unavailable this run._
 
 ### Dark Reading
+- [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
+- [Glucose Monitor Bugs Could Open Door to Fatal Overdoses](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses)
+- [Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation](https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation)
+- [Fortra Confirms Cobalt Strike Disruption Was a Cyberattack](https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack)
+- ['Dolos' AI Attack Hides Malicious Instructions Inside Images](https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images)
 - [Linux Bug Enables Sandbox Escape in Claude Cowork](https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork)
-- [South Korea, Singapore, Hong Kong Scramble Following Financial Breaches](https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches)
-- [Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes](https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes)
-- [Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem](https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem)
-- [Massive GitHub Infostealer Campaign Faked Legitimacy for Months](https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months)
-- [Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond](https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast)
-- [Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps](https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps)
 
 ### SecurityWeek
-- [Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light](https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/)
-- [Australia Post Data Breach Impacts 5.3 Million People](https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/)
-- [ICS Patch Tuesday: Siemens, Schneider Close Out the Year](https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/)
-- [Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident](https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/)
-- [Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure](https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/)
-- [Chrome, Firefox Updates Patch 387 Vulnerabilities](https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/)
-- [Cyberattacks Hit Several Munich Re Group Companies](https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/)
-- [Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities](https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/)
-- [Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day](https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/)
-- [Kora Security Emerges From Stealth Mode With $20 Million in Funding](https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/)
+- [Exploitation of NemesIIS .NET Framework Flaw Surges](https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/)
+- [Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV](https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/)
+- [Nestle Confirms Hackers Accessed Employee and Consumer Data](https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/)
+- [AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says](https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/)
+- [10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs](https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/)
+- [Fortinet Warns of Exploited FortiManager Vulnerability](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/)
+- [2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control](https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/)
+- [F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities](https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/)
+- [Xage Security Raises $65 Million to Expand Zero Trust Platform](https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/)
+- [Cisco Warns of Another Exploited Secure Email Gateway Vulnerability](https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/)
 
 ### The Record
-- [Japanese opposition party discloses data breach affecting hundreds of members](https://therecord.media/japan-cyberattack-political-party)
-- [Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find](https://therecord.media/china-anthropic-mythos-kimi)
-- [UK launches long-delayed National Cyber Action Plan](https://therecord.media/uk-national-cyber-action-plan)
-- [UK unveils rules to ban children under 16 from social media starting in May](https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media)
-- [Major cyber info-sharing law would get a brief reprieve under House spending bill](https://therecord.media/cisa-2015-info-sharing-renewal-house-cr)
+- [Raskin demands answers from FBI director over hacks that compromised sensitive data](https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches)
+- [Nestlé confirms data breach after two hacking groups claim responsibility](https://therecord.media/nestle-data-breach-two-groups-claim-hack)
+- [Major Australian grocery chain takes down online platforms following cyber incident](https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms)
+- [GCHQ’s recruitment problem is getting worse, watchdog figures show](https://therecord.media/gchq-recruitment-problem-getting-worse)
+- [German police dismantle Chaos ransomware network, four arrested in Ukraine](https://therecord.media/germany-ransomware-blacksuit-chaos)
 
 ### Infosecurity Magazine
+- [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)
+- [Data Breaches Drive Price Hikes at 44% of Small Businesses](https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/)
+- [HashiCorp Halts HCP Terraform Over Unauthorized Access](https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/)
+- [Ransomware Attacks Up 60%, Despite Sharp Drop in Payments](https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/)
+- [Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information](https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/)
+- [NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse](https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/)
 - [Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools](https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/)
 - [Cobalt Strike Returns Online After AI-Driven Cyber Incident](https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/)
 - [StormStealer Infostealer Hides Payload Inside Playable MP4 Video](https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/)
 - [UK Government Unveils National Cyber Action Plan with Urgent Call to Action](https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/)
 - [Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days](https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/)
-- [LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions](https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/)
-- [Australia Post Breach Hits Five Million Customers and Staff](https://www.infosecurity-magazine.com/news/australia-post-breach/)
-- [Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool](https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/)
-- [Woolworths Australia Website Offline Following Suspected Cyber Incident](https://www.infosecurity-magazine.com/news/woolworths-australia-website/)
-- [LG Energy Recovers After Cyber-Attack Forced Global Shutdown](https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/)
-- [South African Port Giant Transnet Reboots After Malware Incident](https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/)
 
 ### CyberScoop
+- [Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony](https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/)
+- [Advocates press Congress to include Stop CSAM Act in defense bill](https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/)
+- [NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability](https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/)
+- [Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers](https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/)
 - [Emerging ransomware gang uses custom tool to take out security software](https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/)
 - [Post-quantum cryptography is not the finish line](https://cyberscoop.com/post-quantum-cryptography-crypto-agility-virtru-op-ed/)
-- [Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation](https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/)
-- [EU votes Wednesday on sanctions against Iran over French fridge hacks](https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/)
-- [Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote](https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/)
-- [HashiCorp restricts new software releases after credential theft in its build systems](https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/)
-- [Meta debuts WhatsApp scam alerts, powered by machine learning](https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/)
 
 ### Cisco Talos
-- [Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities](https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/)
+- [CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)](https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/)
 
 ### Unit 42 (Palo Alto)
-_No new items / feed unavailable this run._
+- [NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/)
+- [How Agentic AI Is Changing the Healthcare Cyberthreat Landscape](https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/)
 
 ### Microsoft Security Blog
-- [ClickFix campaign targets crypto users with AI coding agent](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/)
+_No new items / feed unavailable this run._
 
 ### Google Cloud Threat Intel
 _No new items / feed unavailable this run._
 
 ### SANS Internet Storm Center
+- [ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33598)
 - [NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)](https://isc.sans.edu/diary/rss/33592)
-- [ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)](https://isc.sans.edu/diary/rss/33590)
-- [Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)](https://isc.sans.edu/diary/rss/33588)
+- [Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)](https://isc.sans.edu/diary/rss/33594)
 
 ### Securelist (Kaspersky)
-- [Kaspersky Security Bulletin 2026. Statistics](https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/)
+- [Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)](https://securelist.com/tr/cve-2026-142748-nemesiis/122238/)
 
 ### CrowdStrike Blog
+- [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 - [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+- [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+- [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 - [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 - [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
 - [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
 - [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
 - [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
 - [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
-- [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
-- [CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/)
-- [Beyond the Container: Securing Kubernetes from Audit Logs to Runtime](https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/)
 
 ### FortiGuard Threat Signal
+- [NemesIIS & iis2bleed- Critical IIS / ASP.NET RCE Chain in Microsoft Windows](https://fortiguard.fortinet.com/threat-signal-report/6691)
 - [NSA Post-Quantum Cryptography Advisory](https://fortiguard.fortinet.com/threat-signal-report/6690)
 
 ## Fetch issues this run
